@@ -36,9 +36,10 @@
       </a>
       <nav class="topbar__nav-wrap" data-i18n-aria-label="nav.label" aria-label="Navigazione principale">
         <ul class="topbar__nav">
-          <li><a href="../"><span aria-hidden="true">←</span> <span data-i18n="nav.back">Portfolio</span></a></li>
+          <li><a href="../"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg> <span data-i18n="nav.back">Portfolio</span></a></li>
           <li><a href="#about" data-i18n="nav.about">Chi sono</a></li>
           <li><a href="#skills" data-i18n="nav.skills">Competenze</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Esperienza</a></li>
           <li><a href="#projects" data-i18n="nav.projects">Progetti</a></li>
           <li><a href="#contact" data-i18n="nav.contact">Contatti</a></li>
         </ul>
@@ -55,14 +56,13 @@
         <p class="eyebrow" data-i18n="hero.eyebrow">Progetto · Esame di maturità 2026</p>
         <h1 id="hero-title" class="page-head__title" data-i18n="hero.title">Tesina di maturità 2026</h1>
         <p class="page-head__lead" data-i18n="hero.lead">
-          Il progetto che ho presentato all'esame di maturità: un sito sul web design per attività
-          locali e piccoli brand. È nato da un'osservazione — troppi siti tutti uguali: lenti,
-          confusi, dimenticati — e dall'idea di creare pagine utili, che raccontino bene un progetto
-          e funzionino davvero su telefono.
+          Il progetto che ho presentato all'esame di maturità, dedicato al web design. È nato da
+          un'osservazione — troppi siti tutti uguali: lenti, confusi, dimenticati — e dall'idea di
+          creare pagine utili, che raccontino bene un progetto e funzionino davvero su telefono.
         </p>
         <div class="actions">
           <a class="btn btn--primary" href="#projects" data-i18n="hero.cta">Guarda i lavori</a>
-          <a class="btn btn--ghost" href="../" data-i18n="hero.back">Torna al portfolio</a>
+          <a class="btn btn--ghost" href="../"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg> <span data-i18n="hero.back">Torna al portfolio</span></a>
         </div>
       </section>
 
@@ -93,9 +93,8 @@
             trasformarle in una pagina che una persona capisce in pochi secondi.
           </p>
           <p data-i18n="about.p3">
-            Questa pagina racconta il progetto che ho presentato all'esame di maturità 2026: non la
-            vetrina di uno studio avviato, ma un punto di partenza, con lavori veri e progressi
-            visibili.
+            Questa pagina racconta il progetto che ho presentato all'esame di maturità 2026 e
+            raccoglie competenze, esperienze e progetti di questo percorso.
           </p>
           <p data-i18n="about.p4">
             Nel tempo libero seguo tecnologia, design e brand emergenti. E sì, a volte passo
@@ -161,41 +160,64 @@
         </div>
       </section>
 
-      <!-- ─── LAVORI DEL PROGETTO ──────────────────────────── -->
+      <!-- ─── ESPERIENZA ───────────────────────────────────── -->
+      <section class="card card--exp" id="experience" aria-labelledby="exp-title">
+        <p class="card__label" data-i18n="exp.label">Esperienza</p>
+        <h2 id="exp-title" class="section-title" data-i18n="exp.title">Esperienza lavorativa</h2>
+        <ol class="timeline">
+          <li class="timeline__item timeline__item--current">
+            <span class="timeline__when" data-i18n="exp.1.when">Ott 2026 – in corso</span>
+            <h3 class="card__title" data-i18n="exp.1.role">Data Center Trainee (apprendistato)</h3>
+            <span class="timeline__org" data-i18n="exp.1.org">Equans · Area Milano</span>
+            <p class="timeline__desc" data-i18n="exp.1.desc">
+              Gestione e monitoraggio dell'infrastruttura di un data center.
+            </p>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__when" data-i18n="exp.2.when">Feb 2025 – set 2026</span>
+            <h3 class="card__title" data-i18n="exp.2.role">Cameriere / Chef de rang</h3>
+            <span class="timeline__org" data-i18n="exp.2.org">Ristorazione</span>
+            <p class="timeline__desc" data-i18n="exp.2.desc">
+              Servizio ad alto ritmo, gestione autonoma di un rango, lavoro in team sotto pressione.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ─── PROGETTI ─────────────────────────────────────── -->
       <section class="card card--projects" id="projects" aria-labelledby="projects-title">
         <p class="card__label" data-i18n="projects.label">Progetti</p>
-        <h2 id="projects-title" class="section-title" data-i18n="projects.title">Lavori e demo</h2>
+        <h2 id="projects-title" class="section-title" data-i18n="projects.title">I miei progetti</h2>
         <p class="muted section-lead" data-i18n="projects.lead">
-          I lavori presentati con la tesina: una demo pubblicata e due progetti in lavorazione.
+          Progetti realizzati tra scuola e tempo libero.
         </p>
         <div class="tiles">
           <article class="tile">
-            <span class="pill" data-i18n="projects.status.done">Demo completata</span>
-            <p class="muted small" data-i18n="projects.1.cat">Redesign brand streetwear</p>
+            <span class="pill" data-i18n="projects.1.status">Demo · esercizio di redesign</span>
             <h3 class="card__title">Concrete Dreams</h3>
             <p class="muted small" data-i18n="projects.1.desc">
               Demo di redesign per un brand streetwear. Mi è servita per allenare struttura
               homepage, gerarchia visiva e presentazione prodotti.
             </p>
-            <a class="btn btn--primary btn--sm tile__cta" href="https://stefano-ferraro.github.io/ConcreteDreams/" target="_blank" rel="noopener noreferrer" data-i18n="projects.1.cta">Apri progetto</a>
+            <a class="btn btn--primary btn--sm tile__cta" href="https://stefano-ferraro.github.io/ConcreteDreams/" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.open">Apri progetto</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
           </article>
           <article class="tile">
-            <span class="pill pill--wip" data-i18n="projects.status.wip">In corso</span>
-            <p class="muted small" data-i18n="projects.2.cat">Sito attività locale</p>
-            <h3 class="card__title" data-i18n="projects.2.title">In arrivo</h3>
+            <span class="pill" data-i18n="projects.2.status">Progetto scolastico</span>
+            <h3 class="card__title">ALACER</h3>
             <p class="muted small" data-i18n="projects.2.desc">
-              Progetto in sviluppo per attività locale. Prossimo passo: chiudere contenuti e test mobile.
+              Sito web per una compagnia immaginaria di networking e crescita per startup e piccoli
+              brand. Landing completa con servizi, team e analisi economica.
             </p>
-            <span class="btn btn--sm btn--disabled tile__cta" aria-disabled="true" data-i18n="projects.2.btn">In lavorazione</span>
+            <a class="btn btn--primary btn--sm tile__cta" href="https://stefano-ferraro.github.io/Alacer/" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.open">Apri progetto</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
           </article>
           <article class="tile">
-            <span class="pill pill--wip" data-i18n="projects.status.wip">In corso</span>
-            <p class="muted small" data-i18n="projects.3.cat">Sito brand creativo</p>
-            <h3 class="card__title" data-i18n="projects.3.title">In arrivo</h3>
+            <span class="pill" data-i18n="projects.3.status">3D &amp; Creatività</span>
+            <h3 class="card__title" data-i18n="projects.3.title">Render Blender</h3>
             <p class="muted small" data-i18n="projects.3.desc">
-              Spazio riservato al prossimo caso studio. L’idea è pubblicare qui i progressi, non solo il risultato finale.
+              Esperimenti di modellazione 3D e rendering in Blender. Oggetti, scene e materiali
+              realizzati nel tempo libero per esplorare la grafica 3D.
             </p>
-            <span class="btn btn--sm btn--disabled tile__cta" aria-disabled="true" data-i18n="projects.3.btn">In lavorazione</span>
+            <a class="btn btn--primary btn--sm tile__cta" href="../blender/"><span data-i18n="projects.gallery">Guarda la gallery</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
           </article>
         </div>
       </section>
@@ -204,22 +226,25 @@
       <section class="card card--contact" id="contact" aria-labelledby="contact-title">
         <p class="card__label" data-i18n="contact.label">Contatti</p>
         <h2 id="contact-title" class="section-title" data-i18n="contact.title">Trovami qui</h2>
-        <ul class="contact__links">
+        <ul class="contact-list">
           <li>
-            <a class="tile" href="mailto:stefanoferraroo17@gmail.com">
-              <span class="card__title">Email <span aria-hidden="true">→</span></span>
+            <a class="tile contact" href="mailto:stefanoferraroo17@gmail.com">
+              <span class="contact__name">Email <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+              <span class="contact__value">stefanoferraroo17@gmail.com</span>
               <span class="muted small" data-i18n="contact.email.hint">Scrivimi direttamente per qualsiasi cosa.</span>
             </a>
           </li>
           <li>
-            <a class="tile" href="https://www.linkedin.com/in/stefano-angelo-ferraro" target="_blank" rel="noopener noreferrer">
-              <span class="card__title">LinkedIn <span aria-hidden="true">↗</span></span>
+            <a class="tile contact" href="https://www.linkedin.com/in/stefano-angelo-ferraro" target="_blank" rel="noopener noreferrer">
+              <span class="contact__name">LinkedIn <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+              <span class="contact__value">in/stefano-angelo-ferraro</span>
               <span class="muted small" data-i18n="contact.linkedin.hint">Il mio profilo professionale e percorso formativo.</span>
             </a>
           </li>
           <li>
-            <a class="tile" href="https://github.com/stefano-ferraro" target="_blank" rel="noopener noreferrer">
-              <span class="card__title">GitHub <span aria-hidden="true">↗</span></span>
+            <a class="tile contact" href="https://github.com/stefano-ferraro" target="_blank" rel="noopener noreferrer">
+              <span class="contact__name">GitHub <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+              <span class="contact__value">github.com/stefano-ferraro</span>
               <span class="muted small" data-i18n="contact.github.hint">Tutti i miei progetti e il codice sorgente.</span>
             </a>
           </li>

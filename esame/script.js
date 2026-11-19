@@ -11,13 +11,14 @@ SFLang.init({
     "nav.back": "Portfolio",
     "nav.about": "Chi sono",
     "nav.skills": "Competenze",
+    "nav.experience": "Esperienza",
     "nav.projects": "Progetti",
     "nav.contact": "Contatti",
 
     "hero.eyebrow": "Progetto · Esame di maturità 2026",
     "hero.title": "Tesina di maturità 2026",
     "hero.lead":
-      "Il progetto che ho presentato all'esame di maturità: un sito sul web design per attività locali e piccoli brand. È nato da un'osservazione — troppi siti tutti uguali: lenti, confusi, dimenticati — e dall'idea di creare pagine utili, che raccontino bene un progetto e funzionino davvero su telefono.",
+      "Il progetto che ho presentato all'esame di maturità, dedicato al web design. È nato da un'osservazione — troppi siti tutti uguali: lenti, confusi, dimenticati — e dall'idea di creare pagine utili, che raccontino bene un progetto e funzionino davvero su telefono.",
     "hero.cta": "Guarda i lavori",
     "hero.back": "Torna al portfolio",
 
@@ -30,7 +31,7 @@ SFLang.init({
     "about.p2":
       "Da lì ho iniziato a fissarmi col web: mi interessa prendere informazioni sparse e trasformarle in una pagina che una persona capisce in pochi secondi.",
     "about.p3":
-      "Questa pagina racconta il progetto che ho presentato all'esame di maturità 2026: non la vetrina di uno studio avviato, ma un punto di partenza, con lavori veri e progressi visibili.",
+      "Questa pagina racconta il progetto che ho presentato all'esame di maturità 2026 e raccoglie competenze, esperienze e progetti di questo percorso.",
     "about.p4":
       "Nel tempo libero seguo tecnologia, design e brand emergenti. E sì, a volte passo più tempo a sistemare due spaziature che a scegliere cosa mangiare.",
 
@@ -56,26 +57,33 @@ SFLang.init({
     "skills.p3.title": "Brand e contenuti digitali",
     "skills.p3.desc": "Interesse per identità visiva, comunicazione digitale e progetti creativi.",
 
+
+    "exp.label": "Esperienza",
+    "exp.title": "Esperienza lavorativa",
+    "exp.1.when": "Ott 2026 – in corso",
+    "exp.1.role": "Data Center Trainee (apprendistato)",
+    "exp.1.org": "Equans · Area Milano",
+    "exp.1.desc": "Gestione e monitoraggio dell'infrastruttura di un data center.",
+    "exp.2.when": "Feb 2025 – set 2026",
+    "exp.2.role": "Cameriere / Chef de rang",
+    "exp.2.org": "Ristorazione",
+    "exp.2.desc": "Servizio ad alto ritmo, gestione autonoma di un rango, lavoro in team sotto pressione.",
+
     "projects.label": "Progetti",
-    "projects.title": "Lavori e demo",
-    "projects.lead":
-      "I lavori presentati con la tesina: una demo pubblicata e due progetti in lavorazione.",
-    "projects.status.done": "Demo completata",
-    "projects.status.wip": "In corso",
-    "projects.1.cat": "Redesign brand streetwear",
+    "projects.title": "I miei progetti",
+    "projects.lead": "Progetti realizzati tra scuola e tempo libero.",
+    "projects.open": "Apri progetto",
+    "projects.gallery": "Guarda la gallery",
+    "projects.1.status": "Demo · esercizio di redesign",
     "projects.1.desc":
       "Demo di redesign per un brand streetwear. Mi è servita per allenare struttura homepage, gerarchia visiva e presentazione prodotti.",
-    "projects.1.cta": "Apri progetto",
-    "projects.2.cat": "Sito attività locale",
-    "projects.2.title": "In arrivo",
+    "projects.2.status": "Progetto scolastico",
     "projects.2.desc":
-      "Progetto in sviluppo per attività locale. Prossimo passo: chiudere contenuti e test mobile.",
-    "projects.2.btn": "In lavorazione",
-    "projects.3.cat": "Sito brand creativo",
-    "projects.3.title": "In arrivo",
+      "Sito web per una compagnia immaginaria di networking e crescita per startup e piccoli brand. Landing completa con servizi, team e analisi economica.",
+    "projects.3.status": "3D & Creatività",
+    "projects.3.title": "Render Blender",
     "projects.3.desc":
-      "Spazio riservato al prossimo caso studio. L’idea è pubblicare qui i progressi, non solo il risultato finale.",
-    "projects.3.btn": "In lavorazione",
+      "Esperimenti di modellazione 3D e rendering in Blender. Oggetti, scene e materiali realizzati nel tempo libero per esplorare la grafica 3D.",
 
     "contact.label": "Contatti",
     "contact.title": "Trovami qui",
@@ -95,13 +103,14 @@ SFLang.init({
     "nav.back": "Portfolio",
     "nav.about": "About",
     "nav.skills": "Skills",
+    "nav.experience": "Experience",
     "nav.projects": "Projects",
     "nav.contact": "Contact",
 
     "hero.eyebrow": "Project · Maturità 2026 final exam",
     "hero.title": "Maturità 2026 final project",
     "hero.lead":
-      "The project I presented at my high-school final exam: a website about web design for local businesses and small brands. It started from an observation — too many sites look the same: slow, confusing, forgotten — and from the idea of making useful pages that tell a project's story well and actually work on phones.",
+      "The project I presented at my high-school final exam, focused on web design. It started from an observation — too many sites look the same: slow, confusing, forgotten — and from the idea of making useful pages that tell a project's story well and actually work on phones.",
     "hero.cta": "See the work",
     "hero.back": "Back to portfolio",
 
@@ -114,7 +123,7 @@ SFLang.init({
     "about.p2":
       "That led me to web work. I like taking scattered information and turning it into a page someone can understand in a few seconds.",
     "about.p3":
-      "This page presents the project I submitted for my 2026 final exam: not the website of an established studio, but a starting point, with real work and visible progress.",
+      "This page presents the project I submitted for my 2026 final exam and brings together the skills, experience and projects from that journey.",
     "about.p4":
       "In my free time I follow tech, design and emerging brands. Also, I can spend 20 minutes adjusting spacing and call it a “quick fix.”",
 
@@ -140,26 +149,33 @@ SFLang.init({
     "skills.p3.title": "Brand & digital content",
     "skills.p3.desc": "Interest in visual identity, digital communication and creative projects.",
 
+
+    "exp.label": "Experience",
+    "exp.title": "Work experience",
+    "exp.1.when": "Oct 2026 – present",
+    "exp.1.role": "Data Center Trainee (apprenticeship)",
+    "exp.1.org": "Equans · Milan area",
+    "exp.1.desc": "Managing and monitoring data center infrastructure.",
+    "exp.2.when": "Feb 2025 – Sep 2026",
+    "exp.2.role": "Waiter / Chef de rang",
+    "exp.2.org": "Hospitality",
+    "exp.2.desc": "Fast-paced service, independently running a station of tables, teamwork under pressure.",
+
     "projects.label": "Projects",
-    "projects.title": "Work and demos",
-    "projects.lead":
-      "The work presented with the project: one published demo and two projects in progress.",
-    "projects.status.done": "Completed demo",
-    "projects.status.wip": "In progress",
-    "projects.1.cat": "Streetwear brand redesign",
+    "projects.title": "My projects",
+    "projects.lead": "Projects built at school and in my free time.",
+    "projects.open": "View project",
+    "projects.gallery": "View gallery",
+    "projects.1.status": "Demo · redesign exercise",
     "projects.1.desc":
       "Streetwear redesign demo. I used it to practice homepage structure, visual hierarchy, and product presentation.",
-    "projects.1.cta": "View project",
-    "projects.2.cat": "Local business website",
-    "projects.2.title": "Coming soon",
+    "projects.2.status": "School project",
     "projects.2.desc":
-      "Local business project in progress. Next step: finalize content and complete mobile checks.",
-    "projects.2.btn": "In progress",
-    "projects.3.cat": "Creative brand website",
-    "projects.3.title": "Coming soon",
+      "Website for a fictional networking and growth company for startups and small brands. Full landing page with services, team and economic analysis.",
+    "projects.3.status": "3D & Creativity",
+    "projects.3.title": "Blender renders",
     "projects.3.desc":
-      "Reserved for the next case study. I want to show progress here, not just polished final outcomes.",
-    "projects.3.btn": "In progress",
+      "3D modelling and rendering experiments in Blender. Objects, scenes and materials made in my free time while exploring 3D graphics.",
 
     "contact.label": "Contact",
     "contact.title": "Find me here",

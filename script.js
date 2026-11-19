@@ -32,8 +32,8 @@ SFLang.init({
     "projects.label": "Progetti",
     "projects.0.cat": "Esame di maturità",
     "projects.0.title": "Tesina di maturità 2026",
-    "projects.0.desc": "Il progetto presentato all'esame: un sito sul web design per attività locali e piccoli brand.",
-    "projects.1.cat": "Esperimento web design",
+    "projects.0.desc": "Il progetto che ho presentato all'esame di maturità, dedicato al web design.",
+    "projects.1.cat": "Demo · esercizio di redesign",
     "projects.1.desc": "Concept e redesign di un brand streetwear: UI, identità visiva e frontend.",
     "projects.2.cat": "Progetto scolastico",
     "projects.2.desc": "Landing per una compagnia immaginaria di networking per startup e piccoli brand.",
@@ -54,7 +54,7 @@ SFLang.init({
     "contact.label": "Contatti",
     "cv.label": "Curriculum",
     "cv.status": "CV in aggiornamento",
-    "cv.linkedin": "Il mio percorso su LinkedIn ↗",
+    "cv.linkedin": "Il mio percorso su LinkedIn",
     "footer.place": "Milano, Italia"
   },
   en: {
@@ -89,8 +89,8 @@ SFLang.init({
     "projects.label": "Projects",
     "projects.0.cat": "Final exam",
     "projects.0.title": "Maturità 2026 final project",
-    "projects.0.desc": "The project presented at my final exam: a website about web design for local businesses and small brands.",
-    "projects.1.cat": "Web design experiment",
+    "projects.0.desc": "The project I presented at my high-school final exam, focused on web design.",
+    "projects.1.cat": "Demo · redesign exercise",
     "projects.1.desc": "Concept and redesign of a streetwear brand: UI, visual identity and frontend.",
     "projects.2.cat": "School project",
     "projects.2.desc": "Landing page for a fictional networking company for startups and small brands.",
@@ -111,7 +111,7 @@ SFLang.init({
     "contact.label": "Contact",
     "cv.label": "Résumé",
     "cv.status": "CV being updated",
-    "cv.linkedin": "My background on LinkedIn ↗",
+    "cv.linkedin": "My background on LinkedIn",
     "footer.place": "Milan, Italy"
   }
 });

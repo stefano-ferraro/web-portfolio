@@ -71,6 +71,15 @@ button { font: inherit; color: inherit; }
 }
 .skip-link:focus { top: 1rem; }
 
+/* Icone inline (SVG): stessa altezza del testo, allineate alla riga */
+.icon {
+  display: inline-block;
+  flex: none;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+}
+
 .visually-hidden {
   position: absolute !important;
   width: 1px; height: 1px;
@@ -163,6 +172,7 @@ button { font: inherit; color: inherit; }
   border-radius: 999px;
   font-size: 0.95rem;
   font-weight: 500;
+  gap: 0.4rem;
   white-space: nowrap;
   text-decoration: none;
   color: var(--text-muted);
@@ -384,6 +394,7 @@ a.tile:hover { border-color: rgba(255, 255, 255, 0.32); background: rgba(255, 25
   top: 1rem;
   right: 1rem;
   font-size: 1.1rem;
+  line-height: 1;
   transition: transform 0.2s var(--ease);
 }
 .project:hover .project__arrow { transform: translate(2px, -2px); }
@@ -412,21 +423,18 @@ a.tile:hover { border-color: rgba(255, 255, 255, 0.32); background: rgba(255, 25
   transform: translateY(-2px);
 }
 
-/* Contatti */
-.links { display: grid; gap: 0.5rem; }
-.links a {
-  display: flex;
-  justify-content: space-between;
+/* Contatti (condiviso: home ed esame/) */
+.contact-list { display: grid; gap: 0.75rem; }
+.contact { gap: 0.2rem; }
+.contact__name {
+  display: inline-flex;
   align-items: center;
-  min-height: 48px;
-  padding: 0.5rem 1rem;
-  border-radius: var(--radius-inner);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  font-weight: 500;
-  text-decoration: none;
-  transition: border-color 0.2s;
+  gap: 0.45rem;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
 }
-.links a:hover { border-color: rgba(255, 255, 255, 0.32); }
+.contact__value { font-size: 0.92rem; overflow-wrap: anywhere; }
 
 /* CV */
 .bento .card--cv { display: grid; gap: 0.9rem; align-content: start; }
@@ -476,7 +484,7 @@ a.tile:hover { border-color: rgba(255, 255, 255, 0.32); background: rgba(255, 25
   .bento .card--about { grid-template-columns: 1fr 1.5fr; padding: 1.75rem; }
   .bento .card--exp .timeline { grid-template-columns: 1fr; }
   .projects { grid-template-columns: repeat(4, 1fr); }
-  .links { grid-template-columns: repeat(2, 1fr); }
+  .bento .contact-list { grid-template-columns: repeat(3, 1fr); }
 }
 
 /* ─── Movimento ridotto ────────────────────────────────────────────── */

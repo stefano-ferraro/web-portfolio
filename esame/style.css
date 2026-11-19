@@ -39,7 +39,7 @@
 .prose__lead { color: var(--text) !important; font-size: 1.05rem; }
 
 /* Griglie di riquadri */
-.tiles, .contact__links { display: grid; gap: 0.75rem; }
+.tiles { display: grid; gap: 0.75rem; }
 .tile .chips { margin-top: 0.6rem; }
 .tile .card__title { margin-bottom: 0.15rem; }
 .tile__cta { justify-self: start; margin-top: 0.75rem; }
@@ -49,11 +49,12 @@
 /* ─── Tablet ───────────────────────────────────────────────────────── */
 @media (min-width: 640px) {
   .bento-esame { gap: 20px; grid-template-columns: repeat(2, 1fr); }
-  .card--about, .card--skills, .card--projects, .card--contact { grid-column: 1 / -1; }
+  .card--about, .card--skills, .card--exp, .card--projects, .card--contact { grid-column: 1 / -1; }
+  .card--exp .timeline { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
   .card--photo img { aspect-ratio: auto; min-height: 100%; }
   .prose { grid-template-columns: repeat(2, 1fr); max-width: none; gap: 0.9rem 2rem; }
   .prose__lead { grid-column: 1 / -1; }
-  .contact__links { grid-template-columns: repeat(3, 1fr); }
+  .contact-list { grid-template-columns: repeat(3, 1fr); }
 }
 
 /* ─── Desktop: bento a 6 colonne ───────────────────────────────────── */
@@ -64,6 +65,7 @@
       "hero     hero     hero     hero     photo    photo"
       "about    about    about    about    about    about"
       "skills   skills   skills   skills   skills   skills"
+      "exp      exp      exp      exp      exp      exp"
       "projects projects projects projects projects projects"
       "contact  contact  contact  contact  contact  contact";
   }
@@ -71,6 +73,7 @@
   .card--photo    { grid-area: photo; }
   .card--about    { grid-area: about; }
   .card--skills   { grid-area: skills; }
+  .card--exp      { grid-area: exp; }
   .card--projects { grid-area: projects; }
   .card--contact  { grid-area: contact; }
   .tiles { grid-template-columns: repeat(3, 1fr); }
