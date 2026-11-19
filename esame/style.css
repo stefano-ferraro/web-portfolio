@@ -64,8 +64,8 @@
     grid-template-areas:
       "hero     hero     hero     hero     photo    photo"
       "about    about    about    about    about    about"
-      "skills   skills   skills   skills   skills   skills"
       "exp      exp      exp      exp      exp      exp"
+      "skills   skills   skills   skills   skills   skills"
       "projects projects projects projects projects projects"
       "contact  contact  contact  contact  contact  contact";
   }
@@ -76,6 +76,7 @@
   .card--exp      { grid-area: exp; }
   .card--projects { grid-area: projects; }
   .card--contact  { grid-area: contact; }
-  .tiles { grid-template-columns: repeat(3, 1fr); }
+  /* auto-fit: 3 riquadri → 3 colonne, 2 riquadri → 2 colonne larghe, nessun buco */
+  .tiles { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
   .card--photo img { max-height: 420px; }
 }

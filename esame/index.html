@@ -30,16 +30,15 @@
     </div>
 
     <header class="topbar">
-      <a class="topbar__brand" href="../">
+      <a class="topbar__brand" href="../index.html">
         <img src="../assets/favicon.png" alt="" width="36" height="36" />
         <span>Stefano Ferraro</span>
       </a>
       <nav class="topbar__nav-wrap" data-i18n-aria-label="nav.label" aria-label="Navigazione principale">
         <ul class="topbar__nav">
-          <li><a href="../"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg> <span data-i18n="nav.back">Portfolio</span></a></li>
           <li><a href="#about" data-i18n="nav.about">Chi sono</a></li>
-          <li><a href="#skills" data-i18n="nav.skills">Competenze</a></li>
           <li><a href="#experience" data-i18n="nav.experience">Esperienza</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Competenze</a></li>
           <li><a href="#projects" data-i18n="nav.projects">Progetti</a></li>
           <li><a href="#contact" data-i18n="nav.contact">Contatti</a></li>
         </ul>
@@ -62,7 +61,6 @@
         </p>
         <div class="actions">
           <a class="btn btn--primary" href="#projects" data-i18n="hero.cta">Guarda i lavori</a>
-          <a class="btn btn--ghost" href="../"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg> <span data-i18n="hero.back">Torna al portfolio</span></a>
         </div>
       </section>
 
@@ -85,22 +83,42 @@
           <!-- L'età è scritta dalla GitHub Action "update-age" (secret BIRTH_DATE): non modificarla a mano -->
           <p class="prose__lead">
             <span data-i18n="about.p1a">Sono Stefano Ferraro, ho</span>
-            <span data-age></span>
-            <span data-i18n="about.p1b">anni. Mi sono diplomato Perito in Informatica e Telecomunicazioni all'ITIS E. Torricelli di Milano, dove ho messo basi su programmazione, database, reti e sviluppo software. Oggi lavoro come Data Center Trainee.</span>
+            <span data-age>20</span>
+            <span data-i18n="about.p1b">anni. Mi sono diplomato Perito in Informatica e Telecomunicazioni all'ITIS E. Torricelli di Milano e oggi lavoro come Data Center Trainee in Equans.</span>
           </p>
           <p data-i18n="about.p2">
-            Da lì ho iniziato a fissarmi col web: mi interessa prendere informazioni sparse e
-            trasformarle in una pagina che una persona capisce in pochi secondi.
+            Mi piace capire come funzionano le cose dietro le quinte: infrastruttura, reti e sviluppo
+            software sono i campi che mi interessano di più.
           </p>
           <p data-i18n="about.p3">
-            Questa pagina racconta il progetto che ho presentato all'esame di maturità 2026 e
-            raccoglie competenze, esperienze e progetti di questo percorso.
-          </p>
-          <p data-i18n="about.p4">
-            Nel tempo libero seguo tecnologia, design e brand emergenti. E sì, a volte passo
-            più tempo a sistemare due spaziature che a scegliere cosa mangiare.
+            Nel tempo libero costruisco progetti web e 3D. E sì, a volte passo più tempo a sistemare
+            due spaziature che a scegliere cosa mangiare.
           </p>
         </div>
+      </section>
+
+      <!-- ─── ESPERIENZA ───────────────────────────────────── -->
+      <section class="card card--exp" id="experience" aria-labelledby="exp-title">
+        <p class="card__label" data-i18n="exp.label">Esperienza</p>
+        <h2 id="exp-title" class="section-title" data-i18n="exp.title">Esperienza lavorativa</h2>
+        <ol class="timeline">
+          <li class="timeline__item timeline__item--current">
+            <span class="timeline__when" data-i18n="exp.1.when">Ott 2026 – in corso</span>
+            <h3 class="card__title" data-i18n="exp.1.role">Data Center Trainee (apprendistato)</h3>
+            <span class="timeline__org" data-i18n="exp.1.org">Equans · Area Milano</span>
+            <p class="timeline__desc" data-i18n="exp.1.desc">
+              Gestione e monitoraggio dell'infrastruttura di un data center.
+            </p>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__when" data-i18n="exp.2.when">Feb 2025 – set 2026</span>
+            <h3 class="card__title" data-i18n="exp.2.role">Cameriere / Chef de rang</h3>
+            <span class="timeline__org" data-i18n="exp.2.org">Ristorazione</span>
+            <p class="timeline__desc" data-i18n="exp.2.desc">
+              Servizio ad alto ritmo, gestione autonoma di un rango, lavoro in team sotto pressione.
+            </p>
+          </li>
+        </ol>
       </section>
 
       <!-- ─── COMPETENZE ───────────────────────────────────── -->
@@ -129,7 +147,7 @@
             <h4 class="card__title" data-i18n="skills.s3.title">Networking &amp; Linux</h4>
             <p class="muted small" data-i18n="skills.s3.desc">Basi di reti informatiche, configurazioni essenziali e utilizzo di Linux da terminale.</p>
             <ul class="chips" data-i18n-aria-label="skills.tech" aria-label="Tecnologie">
-              <li>TCP/IP</li><li>DNS</li><li>DHCP</li><li>IPv4</li><li>IPv6</li><li>Linux</li><li>SSH</li><li>Cisco</li>
+              <li>TCP/IP</li><li>DNS</li><li>DHCP</li><li>IPv4</li><li>IPv6</li><li>Linux</li><li>SSH</li><li>Cisco</li><li>Docker</li>
             </ul>
           </article>
         </div>
@@ -140,48 +158,17 @@
             <h4 class="card__title" data-i18n="skills.p1.title">Web Design</h4>
             <p class="muted small" data-i18n="skills.p1.desc">Creazione di interfacce moderne, responsive e curate dal punto di vista visivo.</p>
             <ul class="chips" data-i18n-aria-label="skills.tech" aria-label="Tecnologie">
-              <li>Responsive design</li><li>UI basics</li><li>Landing page</li><li>Portfolio</li>
+              <li>Responsive design</li><li>UI basics</li>
             </ul>
           </article>
           <article class="tile">
             <h4 class="card__title" data-i18n="skills.p2.title">Workflow di sviluppo</h4>
             <p class="muted small" data-i18n="skills.p2.desc">Organizzazione dei progetti, versionamento e pubblicazione online.</p>
             <ul class="chips" data-i18n-aria-label="skills.tech" aria-label="Tecnologie">
-              <li>Git</li><li>GitHub</li><li>GitHub Pages</li><li>VS Code</li><li>Cursor</li>
-            </ul>
-          </article>
-          <article class="tile">
-            <h4 class="card__title" data-i18n="skills.p3.title">Brand e contenuti digitali</h4>
-            <p class="muted small" data-i18n="skills.p3.desc">Interesse per identità visiva, comunicazione digitale e progetti creativi.</p>
-            <ul class="chips" data-i18n-aria-label="skills.tech" aria-label="Tecnologie">
-              <li>Shopify basics</li><li>Figma</li><li>Content design</li><li>Visual identity</li>
+              <li>Git</li><li>GitHub</li><li>GitHub Pages</li><li>VS Code</li><li>Claude Code</li><li>Homebrew</li><li data-i18n="skills.macos">Terminale macOS</li>
             </ul>
           </article>
         </div>
-      </section>
-
-      <!-- ─── ESPERIENZA ───────────────────────────────────── -->
-      <section class="card card--exp" id="experience" aria-labelledby="exp-title">
-        <p class="card__label" data-i18n="exp.label">Esperienza</p>
-        <h2 id="exp-title" class="section-title" data-i18n="exp.title">Esperienza lavorativa</h2>
-        <ol class="timeline">
-          <li class="timeline__item timeline__item--current">
-            <span class="timeline__when" data-i18n="exp.1.when">Ott 2026 – in corso</span>
-            <h3 class="card__title" data-i18n="exp.1.role">Data Center Trainee (apprendistato)</h3>
-            <span class="timeline__org" data-i18n="exp.1.org">Equans · Area Milano</span>
-            <p class="timeline__desc" data-i18n="exp.1.desc">
-              Gestione e monitoraggio dell'infrastruttura di un data center.
-            </p>
-          </li>
-          <li class="timeline__item">
-            <span class="timeline__when" data-i18n="exp.2.when">Feb 2025 – set 2026</span>
-            <h3 class="card__title" data-i18n="exp.2.role">Cameriere / Chef de rang</h3>
-            <span class="timeline__org" data-i18n="exp.2.org">Ristorazione</span>
-            <p class="timeline__desc" data-i18n="exp.2.desc">
-              Servizio ad alto ritmo, gestione autonoma di un rango, lavoro in team sotto pressione.
-            </p>
-          </li>
-        </ol>
       </section>
 
       <!-- ─── PROGETTI ─────────────────────────────────────── -->
@@ -217,7 +204,7 @@
               Esperimenti di modellazione 3D e rendering in Blender. Oggetti, scene e materiali
               realizzati nel tempo libero per esplorare la grafica 3D.
             </p>
-            <a class="btn btn--primary btn--sm tile__cta" href="../blender/"><span data-i18n="projects.gallery">Guarda la gallery</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+            <a class="btn btn--primary btn--sm tile__cta" href="../blender/index.html"><span data-i18n="projects.gallery">Guarda la gallery</span> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
           </article>
         </div>
       </section>

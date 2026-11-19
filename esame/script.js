@@ -8,7 +8,6 @@ SFLang.init({
     "skip": "Vai al contenuto",
     "nav.label": "Navigazione principale",
     "nav.lang": "Lingua",
-    "nav.back": "Portfolio",
     "nav.about": "Chi sono",
     "nav.skills": "Competenze",
     "nav.experience": "Esperienza",
@@ -20,20 +19,17 @@ SFLang.init({
     "hero.lead":
       "Il progetto che ho presentato all'esame di maturità, dedicato al web design. È nato da un'osservazione — troppi siti tutti uguali: lenti, confusi, dimenticati — e dall'idea di creare pagine utili, che raccontino bene un progetto e funzionino davvero su telefono.",
     "hero.cta": "Guarda i lavori",
-    "hero.back": "Torna al portfolio",
 
     "about.label": "Chi sono",
     "about.title": "Da dove parto",
     "about.alt": "Ritratto di Stefano Ferraro",
     "about.p1a": "Sono Stefano Ferraro, ho",
     "about.p1b":
-      "anni. Mi sono diplomato Perito in Informatica e Telecomunicazioni all'ITIS E. Torricelli di Milano, dove ho messo basi su programmazione, database, reti e sviluppo software. Oggi lavoro come Data Center Trainee.",
+      "anni. Mi sono diplomato Perito in Informatica e Telecomunicazioni all'ITIS E. Torricelli di Milano e oggi lavoro come Data Center Trainee in Equans.",
     "about.p2":
-      "Da lì ho iniziato a fissarmi col web: mi interessa prendere informazioni sparse e trasformarle in una pagina che una persona capisce in pochi secondi.",
+      "Mi piace capire come funzionano le cose dietro le quinte: infrastruttura, reti e sviluppo software sono i campi che mi interessano di più.",
     "about.p3":
-      "Questa pagina racconta il progetto che ho presentato all'esame di maturità 2026 e raccoglie competenze, esperienze e progetti di questo percorso.",
-    "about.p4":
-      "Nel tempo libero seguo tecnologia, design e brand emergenti. E sì, a volte passo più tempo a sistemare due spaziature che a scegliere cosa mangiare.",
+      "Nel tempo libero costruisco progetti web e 3D. E sì, a volte passo più tempo a sistemare due spaziature che a scegliere cosa mangiare.",
 
     "skills.label": "Competenze",
     "skills.title": "Le mie competenze",
@@ -47,6 +43,7 @@ SFLang.init({
     "skills.s2.title": "Database",
     "skills.s2.desc": "Progettazione e gestione di basi di dati relazionali.",
     "skills.s2.badge.norm": "Normalizzazione",
+    "skills.macos": "Terminale macOS",
     "skills.s3.title": "Networking & Linux",
     "skills.s3.desc":
       "Basi di reti informatiche, configurazioni essenziali e utilizzo di Linux da terminale.",
@@ -54,8 +51,6 @@ SFLang.init({
     "skills.p1.desc": "Creazione di interfacce moderne, responsive e curate dal punto di vista visivo.",
     "skills.p2.title": "Workflow di sviluppo",
     "skills.p2.desc": "Organizzazione dei progetti, versionamento e pubblicazione online.",
-    "skills.p3.title": "Brand e contenuti digitali",
-    "skills.p3.desc": "Interesse per identità visiva, comunicazione digitale e progetti creativi.",
 
 
     "exp.label": "Esperienza",
@@ -100,7 +95,6 @@ SFLang.init({
     "skip": "Skip to content",
     "nav.label": "Main navigation",
     "nav.lang": "Language",
-    "nav.back": "Portfolio",
     "nav.about": "About",
     "nav.skills": "Skills",
     "nav.experience": "Experience",
@@ -112,20 +106,17 @@ SFLang.init({
     "hero.lead":
       "The project I presented at my high-school final exam, focused on web design. It started from an observation — too many sites look the same: slow, confusing, forgotten — and from the idea of making useful pages that tell a project's story well and actually work on phones.",
     "hero.cta": "See the work",
-    "hero.back": "Back to portfolio",
 
     "about.label": "About",
     "about.title": "Where I'm starting from",
     "about.alt": "Portrait of Stefano Ferraro",
     "about.p1a": "I'm Stefano Ferraro, I'm",
     "about.p1b":
-      "years old. I graduated as an IT and telecommunications technician from ITIS E. Torricelli in Milan, where I built foundations in programming, databases, networks and software development. I currently work as a Data Center Trainee.",
+      "years old. I graduated as an IT and telecommunications technician from ITIS E. Torricelli in Milan, and I now work as a Data Center Trainee at Equans.",
     "about.p2":
-      "That led me to web work. I like taking scattered information and turning it into a page someone can understand in a few seconds.",
+      "I like understanding how things work behind the scenes: infrastructure, networking and software development are the areas I care about most.",
     "about.p3":
-      "This page presents the project I submitted for my 2026 final exam and brings together the skills, experience and projects from that journey.",
-    "about.p4":
-      "In my free time I follow tech, design and emerging brands. Also, I can spend 20 minutes adjusting spacing and call it a “quick fix.”",
+      "In my free time I build web and 3D projects. And yes, sometimes I spend more time fixing a bit of spacing than deciding what to eat.",
 
     "skills.label": "Skills",
     "skills.title": "My skills",
@@ -139,6 +130,7 @@ SFLang.init({
     "skills.s2.title": "Databases",
     "skills.s2.desc": "Designing and managing relational databases.",
     "skills.s2.badge.norm": "Normalization",
+    "skills.macos": "macOS Terminal",
     "skills.s3.title": "Networking & Linux",
     "skills.s3.desc":
       "Networking fundamentals, essential configurations and basic Linux terminal usage.",
@@ -146,8 +138,6 @@ SFLang.init({
     "skills.p1.desc": "Creating modern, responsive and visually polished interfaces.",
     "skills.p2.title": "Development workflow",
     "skills.p2.desc": "Project organization, version control and online publishing.",
-    "skills.p3.title": "Brand & digital content",
-    "skills.p3.desc": "Interest in visual identity, digital communication and creative projects.",
 
 
     "exp.label": "Experience",
