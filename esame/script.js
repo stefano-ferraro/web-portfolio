@@ -25,7 +25,7 @@ SFLang.init({
     "about.alt": "Ritratto di Stefano Ferraro",
     "about.p1a": "Sono Stefano Ferraro, ho",
     "about.p1b":
-      "anni. Mi sono diplomato Perito in Informatica e Telecomunicazioni all'ITIS E. Torricelli di Milano e oggi lavoro come Data Center Trainee in Equans.",
+      "anni. Mi sono diplomato come perito informatico all'ITIS E. Torricelli di Milano e oggi lavoro come Data Center Trainee in Equans.",
     "about.p2":
       "Mi piace capire come funzionano le cose dietro le quinte: infrastruttura, reti e sviluppo software sono i campi che mi interessano di più.",
     "about.p3":
@@ -112,7 +112,7 @@ SFLang.init({
     "about.alt": "Portrait of Stefano Ferraro",
     "about.p1a": "I'm Stefano Ferraro, I'm",
     "about.p1b":
-      "years old. I graduated as an IT and telecommunications technician from ITIS E. Torricelli in Milan, and I now work as a Data Center Trainee at Equans.",
+      "years old. I graduated as an IT technician from ITIS E. Torricelli in Milan, and I now work as a Data Center Trainee at Equans.",
     "about.p2":
       "I like understanding how things work behind the scenes: infrastructure, networking and software development are the areas I care about most.",
     "about.p3":
