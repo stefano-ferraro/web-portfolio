@@ -1,386 +1,117 @@
-(function () {
-  "use strict";
+/* Home — testi IT/EN. Le chiavi corrispondono agli attributi data-i18n in index. */
+SFLang.init({
+  it: {
+    "meta.title": "Stefano Ferraro | Informatica, reti e web",
+    "meta.description":
+      "Stefano Ferraro — Perito in Informatica e Telecomunicazioni, Data Center Trainee a Milano. Progetti web, reti e 3D.",
+    "skip": "Vai al contenuto",
+    "nav.label": "Navigazione principale",
+    "nav.lang": "Lingua",
+    "nav.about": "Chi sono",
+    "nav.experience": "Esperienza",
+    "nav.projects": "Progetti",
+    "nav.contact": "Contatti",
 
-  const STORAGE_KEY = "portfolio-lang";
+    "about.alt": "Ritratto di Stefano Ferraro",
+    "about.eyebrow": "Data Center Trainee · Milano",
+    "about.title": "Codice, reti, 3D e progetti che nascono per curiosità.",
+    "about.lead":
+      "Sono Stefano Ferraro, Perito in Informatica e Telecomunicazioni. Oggi lavoro nell'infrastruttura di un data center; nel tempo libero costruisco siti web e sperimento con il 3D. Mi interessa costruire cose reali e continuare a imparare.",
+    "about.cta": "Guarda i progetti",
 
-  const translations = {
-    it: {
-      "meta.description":
-        "Stefano Ferraro — studente di informatica appassionato di sviluppo, networking, 3D e tecnologia creativa.",
-      "meta.title": "Stefano Ferraro | Studente & Developer",
-      "skip.content": "Vai al contenuto",
-      "nav.main": "Navigazione principale",
-      "nav.about": "Chi sono",
-      "nav.skills": "Competenze",
-      "nav.projects": "Progetti",
-      "nav.contact": "Contatti",
-      "nav.lang": "Seleziona lingua",
-      "nav.menu.open": "Apri menu",
-      "nav.menu.close": "Chiudi menu",
-      "hero.eyebrow": "Studente di Informatica · Milano",
-      "hero.title": "Codice, reti, 3D e progetti che nascono per curiosità.",
-      "hero.subtitle":
-        "Qui trovi chi sono, le competenze che sto sviluppando e i progetti che porto avanti.",
-      "hero.cta.projects": "Guarda i progetti",
-      "hero.cta.github": "GitHub",
-      "about.label": "Chi sono",
-      "about.title": "Studio, codice e curiosità creativa",
-      "about.alt": "Ritratto di Stefano Ferraro",
-      "about.p1":
-        "Sono Stefano Ferraro, studente di informatica all'ITIS Evangelista Torricelli di Milano. In questi anni ho esplorato programmazione, basi di dati, reti informatiche e sviluppo software.",
-      "about.p2":
-        "Quello che mi piace di più di questo campo è che permette di mescolare lati molto diversi: la logica dei sistemi, la creatività del design, la curiosità per come funziona tutto.",
-      "about.p3":
-        "Nel tempo libero ho iniziato a esplorare anche strumenti creativi come Blender per la grafica 3D e Unity per lo sviluppo di esperienze interattive — due mondi che si collegano bene con la programmazione.",
-      "about.p4":
-        "Mi interessa costruire cose reali, sperimentare e continuare a imparare. Che sia un progetto web, un database, una rete o una scena 3D.",
-      "skills.label": "Competenze",
-      "skills.title": "Tecnologie e strumenti",
-      "skills.subtitle":
-        "Quello che ho imparato tra scuola, progetti personali e sperimentazione.",
-      "skills.school.title": "A scuola",
-      "skills.school.aria": "Competenze apprese a scuola, scorri orizzontalmente",
-      "skills.personal.title": "Sviluppo web e workflow",
-      "skills.personal.aria": "Sviluppo web e workflow, scorri orizzontalmente",
-      "skills.s1.title": "Programmazione",
-      "skills.s1.desc": "Basi di programmazione, logica, algoritmi e sviluppo software.",
-      "skills.s2.title": "Database",
-      "skills.s2.desc": "Progettazione e gestione di basi di dati relazionali.",
-      "skills.s2.badge.norm": "Normalizzazione",
-      "skills.s3.title": "Networking & Linux",
-      "skills.s3.desc":
-        "Basi di reti informatiche, configurazioni Cisco e utilizzo di Linux da terminale.",
-      "skills.p1.title": "Web Development",
-      "skills.p1.desc": "Creazione di siti e interfacce web moderne, responsive e curate dal lato visivo.",
-      "skills.p2.title": "Workflow di sviluppo",
-      "skills.p2.desc": "Organizzazione dei progetti, versionamento e pubblicazione online.",
-      "skills.p3.title": "Design e prototipazione",
-      "skills.p3.desc": "Strumenti per progettare interfacce, layout e identità visive.",
-      "skills.creative.title": "3D e strumenti creativi",
-      "skills.creative.aria": "Strumenti creativi e 3D, scorri orizzontalmente",
-      "skills.c1.title": "Blender",
-      "skills.c1.desc": "Modellazione 3D, rendering e sperimentazione con materiali e luci.",
-      "skills.c1.badge.modeling": "Modellazione",
-      "skills.c2.title": "Unity",
-      "skills.c2.desc": "Sviluppo di esperienze interattive e sperimentazione con il game engine Unity.",
-      "skills.c2.badge.gamedev": "Game dev",
-      "skills.c2.badge.physics": "Fisica 2D/3D",
-      "skills.c3.title": "Arduino & Tinkercad",
-      "skills.c3.desc": "Prototipi hardware e simulazioni elettroniche con Arduino e Tinkercad.",
-      "skills.c3.badge.electronics": "Elettronica",
-      "skills.c3.badge.proto": "Prototipazione",
-      "projects.label": "Progetti",
-      "projects.title": "Quello che ho costruito",
-      "projects.lead":
-        "Esperimenti personali, progetti scolastici e prototipi. Ogni lavoro riflette qualcosa che ho esplorato e imparato.",
-      "projects.status.done": "Completato",
-      "projects.status.wip": "In corso",
-      "projects.wip.badge": "WIP",
-      "projects.1.cat": "Esperimento web design",
-      "projects.1.desc":
-        "Concept e redesign di un brand streetwear immaginario. Progetto personale per esplorare UI, identità visiva e sviluppo frontend con HTML, CSS e JS.",
-      "projects.1.cta": "Apri progetto",
-      "projects.2.cat": "3D & Creatività",
-      "projects.2.title": "Render Blender",
-      "projects.2.desc":
-        "Esperimenti di modellazione 3D e rendering in Blender. Oggetti, scene e materiali realizzati nel tempo libero per esplorare la grafica 3D.",
-      "projects.2.cta": "Guarda la gallery",
-      "projects.3.cat": "Progetto scolastico",
-      "projects.3.desc":
-        "Sito web per una compagnia immaginaria di networking e crescita per startup e piccoli brand. Landing completa con servizi, team e analisi economica.",
-      "projects.3.cta": "Apri progetto",
-      "contact.label": "Contatti",
-      "contact.title": "Trovami qui",
-      "contact.lead":
-        "Se vuoi vedere i miei lavori, scrivermi o semplicemente connetterti — ecco dove mi trovo.",
-      "contact.email.hint": "Scrivimi direttamente per qualsiasi cosa.",
-      "contact.github.hint": "Tutti i miei progetti e il codice sorgente.",
-      "contact.linkedin.hint": "Il mio profilo professionale e percorso formativo.",
-      "contact.instagram.hint": "Per un contatto più diretto e informale.",
-      "footer.tag": "Studente di informatica — Milano, Italia",
-      "footer.top": "Torna su",
-    },
-    en: {
-      "meta.description":
-        "Stefano Ferraro — informatics student passionate about development, networking, 3D and creative technology.",
-      "meta.title": "Stefano Ferraro | Student & Developer",
-      "skip.content": "Skip to content",
-      "nav.main": "Main navigation",
-      "nav.about": "About",
-      "nav.skills": "Skills",
-      "nav.projects": "Projects",
-      "nav.contact": "Contact",
-      "nav.lang": "Choose language",
-      "nav.menu.open": "Open menu",
-      "nav.menu.close": "Close menu",
-      "hero.eyebrow": "Informatics Student · Milan",
-      "hero.title": "Code, networks, 3D and projects born out of curiosity.",
-      "hero.subtitle":
-        "Here you'll find who I am, the skills I'm building and the projects I'm working on.",
-      "hero.cta.projects": "View projects",
-      "hero.cta.github": "GitHub",
-      "about.label": "About",
-      "about.title": "Study, code and creative curiosity",
-      "about.alt": "Portrait of Stefano Ferraro",
-      "about.p1":
-        "I'm Stefano Ferraro, an informatics student at ITIS Evangelista Torricelli in Milan. Over these years I've explored programming, databases, networking and software development.",
-      "about.p2":
-        "What I enjoy most about this field is that it lets you mix very different sides: the logic of systems, the creativity of design, the curiosity for how everything works.",
-      "about.p3":
-        "In my free time I've also started exploring creative tools like Blender for 3D graphics and Unity for interactive experiences — two worlds that connect naturally with programming.",
-      "about.p4":
-        "I'm interested in building real things, experimenting and keep learning. Whether it's a web project, a database, a network or a 3D scene.",
-      "skills.label": "Skills",
-      "skills.title": "Technologies & Tools",
-      "skills.subtitle":
-        "What I’ve learned between school, personal projects and experimentation.",
-      "skills.school.title": "At school",
-      "skills.school.aria": "Skills learned at school, scroll horizontally",
-      "skills.personal.title": "Web development & workflow",
-      "skills.personal.aria": "Web development and workflow, scroll horizontally",
-      "skills.s1.title": "Programming",
-      "skills.s1.desc": "Programming fundamentals, logic, algorithms and software development.",
-      "skills.s2.title": "Databases",
-      "skills.s2.desc": "Designing and managing relational databases.",
-      "skills.s2.badge.norm": "Normalization",
-      "skills.s3.title": "Networking & Linux",
-      "skills.s3.desc":
-        "Networking fundamentals, Cisco configurations and Linux terminal usage.",
-      "skills.p1.title": "Web Development",
-      "skills.p1.desc": "Building modern, responsive and visually polished websites and interfaces.",
-      "skills.p2.title": "Development workflow",
-      "skills.p2.desc": "Project organization, version control and online publishing.",
-      "skills.p3.title": "Design & prototyping",
-      "skills.p3.desc": "Tools for designing interfaces, layouts and visual identities.",
-      "skills.creative.title": "3D & creative tools",
-      "skills.creative.aria": "Creative tools and 3D, scroll horizontally",
-      "skills.c1.title": "Blender",
-      "skills.c1.desc": "3D modelling, rendering and experimenting with materials and lighting.",
-      "skills.c1.badge.modeling": "Modelling",
-      "skills.c2.title": "Unity",
-      "skills.c2.desc": "Building interactive experiences and experimenting with the Unity game engine.",
-      "skills.c2.badge.gamedev": "Game dev",
-      "skills.c2.badge.physics": "2D/3D physics",
-      "skills.c3.title": "Arduino & Tinkercad",
-      "skills.c3.desc": "Hardware prototypes and electronics simulations with Arduino and Tinkercad.",
-      "skills.c3.badge.electronics": "Electronics",
-      "skills.c3.badge.proto": "Prototyping",
-      "projects.label": "Projects",
-      "projects.title": "What I’ve built",
-      "projects.lead":
-        "Personal experiments, school projects and prototypes. Each one reflects something I explored and learned.",
-      "projects.status.done": "Completed",
-      "projects.status.wip": "In progress",
-      "projects.wip.badge": "WIP",
-      "projects.1.cat": "Web design experiment",
-      "projects.1.desc":
-        "Concept and redesign of an imaginary streetwear brand. Personal project to explore UI, visual identity and frontend development with HTML, CSS and JS.",
-      "projects.1.cta": "View project",
-      "projects.2.cat": "3D & Creativity",
-      "projects.2.title": "Blender renders",
-      "projects.2.desc":
-        "3D modelling and rendering experiments in Blender. Objects, scenes and materials made in my free time while exploring 3D graphics.",
-      "projects.2.cta": "View gallery",
-      "projects.3.cat": "School project",
-      "projects.3.desc":
-        "Website for an imaginary networking and growth company for startups and small brands. Full landing page with services, team and economic analysis.",
-      "projects.3.cta": "View project",
-      "contact.label": "Contact",
-      "contact.title": "Find me here",
-      "contact.lead":
-        "If you want to see my work, reach out or simply connect — here’s where I am.",
-      "contact.email.hint": "Write to me directly for anything.",
-      "contact.github.hint": "All my projects and source code.",
-      "contact.linkedin.hint": "My professional profile and academic background.",
-      "contact.instagram.hint": "For a more direct and informal contact.",
-      "footer.tag": "Informatics student — Milan, Italy",
-      "footer.top": "Back to top",
-    },
-  };
+    "exp.label": "Esperienza",
+    "exp.1.when": "Ott 2026 – in corso",
+    "exp.1.role": "Data Center Trainee (apprendistato)",
+    "exp.1.org": "Equans · Area Milano",
+    "exp.1.desc": "Gestione e monitoraggio dell'infrastruttura di un data center.",
+    "exp.2.when": "Feb 2025 – set 2026",
+    "exp.2.role": "Cameriere / Chef de rang",
+    "exp.2.org": "Ristorazione",
+    "exp.2.desc": "Servizio ad alto ritmo, gestione autonoma di un rango, lavoro in team sotto pressione.",
 
-  function getStoredLang() {
-    try {
-      const v = localStorage.getItem(STORAGE_KEY);
-      if (v === "it" || v === "en") return v;
-    } catch (e) {
-      /* ignore */
-    }
-    return "it";
+    "projects.label": "Progetti",
+    "projects.0.cat": "Esame di maturità",
+    "projects.0.title": "Tesina di maturità 2026",
+    "projects.0.desc": "Il progetto presentato all'esame: un sito sul web design per attività locali e piccoli brand.",
+    "projects.1.cat": "Esperimento web design",
+    "projects.1.desc": "Concept e redesign di un brand streetwear: UI, identità visiva e frontend.",
+    "projects.2.cat": "Progetto scolastico",
+    "projects.2.desc": "Landing per una compagnia immaginaria di networking per startup e piccoli brand.",
+    "projects.3.cat": "3D & Creatività",
+    "projects.3.title": "Render Blender",
+    "projects.3.desc": "Modellazione 3D e rendering: oggetti, scene e materiali.",
+
+    "skills.label": "Competenze",
+    "skills.dev": "Sviluppo",
+    "skills.net": "Reti e sistemi",
+    "skills.creative": "3D e creatività",
+
+    "edu.label": "Formazione e certificazioni",
+    "edu.degree": "Diploma di Perito in Informatica e Telecomunicazioni",
+    "edu.meta": "ITIS E. Torricelli, Milano · 2020–2026 · Votazione 72/100",
+    "edu.certs": "Certificazioni",
+
+    "contact.label": "Contatti",
+    "cv.label": "Curriculum",
+    "cv.status": "CV in aggiornamento",
+    "cv.linkedin": "Il mio percorso su LinkedIn ↗",
+    "footer.place": "Milano, Italia"
+  },
+  en: {
+    "meta.title": "Stefano Ferraro | IT, networking & web",
+    "meta.description":
+      "Stefano Ferraro — IT and telecommunications technician, Data Center Trainee in Milan. Web, networking and 3D projects.",
+    "skip": "Skip to content",
+    "nav.label": "Main navigation",
+    "nav.lang": "Language",
+    "nav.about": "About",
+    "nav.experience": "Experience",
+    "nav.projects": "Projects",
+    "nav.contact": "Contact",
+
+    "about.alt": "Portrait of Stefano Ferraro",
+    "about.eyebrow": "Data Center Trainee · Milan",
+    "about.title": "Code, networks, 3D and projects born out of curiosity.",
+    "about.lead":
+      "I'm Stefano Ferraro, an IT and telecommunications technician. I currently work on data center infrastructure; in my free time I build websites and experiment with 3D. I like building real things and I never stop learning.",
+    "about.cta": "View projects",
+
+    "exp.label": "Experience",
+    "exp.1.when": "Oct 2026 – present",
+    "exp.1.role": "Data Center Trainee (apprenticeship)",
+    "exp.1.org": "Equans · Milan area",
+    "exp.1.desc": "Managing and monitoring data center infrastructure.",
+    "exp.2.when": "Feb 2025 – Sep 2026",
+    "exp.2.role": "Waiter / Chef de rang",
+    "exp.2.org": "Hospitality",
+    "exp.2.desc": "Fast-paced service, independently running a station of tables, teamwork under pressure.",
+
+    "projects.label": "Projects",
+    "projects.0.cat": "Final exam",
+    "projects.0.title": "Maturità 2026 final project",
+    "projects.0.desc": "The project presented at my final exam: a website about web design for local businesses and small brands.",
+    "projects.1.cat": "Web design experiment",
+    "projects.1.desc": "Concept and redesign of a streetwear brand: UI, visual identity and frontend.",
+    "projects.2.cat": "School project",
+    "projects.2.desc": "Landing page for a fictional networking company for startups and small brands.",
+    "projects.3.cat": "3D & Creativity",
+    "projects.3.title": "Blender renders",
+    "projects.3.desc": "3D modelling and rendering: objects, scenes and materials.",
+
+    "skills.label": "Skills",
+    "skills.dev": "Development",
+    "skills.net": "Networking & systems",
+    "skills.creative": "3D & creative",
+
+    "edu.label": "Education & certifications",
+    "edu.degree": "Technical Diploma in Computer Science and Telecommunications",
+    "edu.meta": "ITIS E. Torricelli, Milan · 2020–2026 · Final grade 72/100",
+    "edu.certs": "Certifications",
+
+    "contact.label": "Contact",
+    "cv.label": "Résumé",
+    "cv.status": "CV being updated",
+    "cv.linkedin": "My background on LinkedIn ↗",
+    "footer.place": "Milan, Italy"
   }
-
-  function setStoredLang(lang) {
-    try {
-      localStorage.setItem(STORAGE_KEY, lang);
-    } catch (e) {
-      /* ignore */
-    }
-  }
-
-  function t(lang, key) {
-    const pack = translations[lang];
-    return (pack && pack[key]) || translations.it[key] || key;
-  }
-
-  function applyI18n(lang) {
-    document.documentElement.lang = lang === "en" ? "en" : "it";
-
-    const titleEl = document.querySelector("title");
-    if (titleEl) titleEl.textContent = t(lang, "meta.title");
-
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute("content", t(lang, "meta.description"));
-
-    document.querySelectorAll("[data-i18n]").forEach(function (el) {
-      const key = el.getAttribute("data-i18n");
-      if (!key) return;
-      el.textContent = t(lang, key);
-    });
-
-    document.querySelectorAll("[data-i18n-aria-label]").forEach(function (el) {
-      const key = el.getAttribute("data-i18n-aria-label");
-      if (!key) return;
-      el.setAttribute("aria-label", t(lang, key));
-    });
-
-    document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
-      const key = el.getAttribute("data-i18n-alt");
-      if (!key) return;
-      el.setAttribute("alt", t(lang, key));
-    });
-
-    document.querySelectorAll(".nav__lang-btn").forEach(function (btn) {
-      const isLang = btn.getAttribute("data-lang") === lang;
-      btn.classList.toggle("is-active", isLang);
-      btn.setAttribute("aria-pressed", isLang ? "true" : "false");
-    });
-
-    const navToggle = document.querySelector(".nav__toggle");
-    if (navToggle) {
-      const open = navToggle.getAttribute("aria-expanded") === "true";
-      navToggle.setAttribute("aria-label", t(lang, open ? "nav.menu.close" : "nav.menu.open"));
-    }
-  }
-
-  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  let currentLang = getStoredLang();
-  applyI18n(currentLang);
-
-  document.querySelectorAll(".nav__lang-btn").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      const next = btn.getAttribute("data-lang");
-      if (!next || next === currentLang) return;
-      currentLang = next;
-      setStoredLang(next);
-      applyI18n(next);
-    });
-  });
-
-  /* Year in footer */
-  const yearEl = document.getElementById("year");
-  if (yearEl) {
-    yearEl.textContent = String(new Date().getFullYear());
-  }
-
-  /* Mobile navigation */
-  const navToggle = document.querySelector(".nav__toggle");
-  const navMenu = document.getElementById("nav-menu");
-  const navLinks = document.querySelectorAll(".nav__link");
-
-  function refreshToggleAria(open) {
-    if (!navToggle) return;
-    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
-    navToggle.setAttribute(
-      "aria-label",
-      t(currentLang, open ? "nav.menu.close" : "nav.menu.open")
-    );
-  }
-
-  function setMenuOpen(open) {
-    if (!navToggle || !navMenu) return;
-    refreshToggleAria(open);
-    navMenu.classList.toggle("is-open", open);
-    document.body.style.overflow = open ? "hidden" : "";
-  }
-
-  /* Initial toggle label */
-  if (navToggle) {
-    refreshToggleAria(false);
-  }
-
-  if (navToggle && navMenu) {
-    navToggle.addEventListener("click", function () {
-      const open = navToggle.getAttribute("aria-expanded") !== "true";
-      setMenuOpen(open);
-    });
-
-    navLinks.forEach(function (link) {
-      link.addEventListener("click", function () {
-        if (window.innerWidth < 768) {
-          setMenuOpen(false);
-        }
-      });
-    });
-
-    window.addEventListener("resize", function () {
-      if (window.innerWidth >= 768) {
-        setMenuOpen(false);
-      }
-    });
-
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") {
-        setMenuOpen(false);
-      }
-    });
-  }
-
-  document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
-    anchor.addEventListener("click", function (e) {
-      const href = this.getAttribute("href");
-      if (!href || href === "#") return;
-
-      if (href === "#top") {
-        if (!prefersReducedMotion) {
-          e.preventDefault();
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        }
-        return;
-      }
-
-      const target = document.querySelector(href);
-      if (!target) return;
-      if (prefersReducedMotion) return;
-
-      e.preventDefault();
-      const header = document.querySelector(".site-header");
-      const offset = header ? header.offsetHeight : 0;
-      const top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - offset - 8);
-      window.scrollTo({ top: top, behavior: "smooth" });
-    });
-  });
-
-  if (!prefersReducedMotion) {
-    const revealEls = document.querySelectorAll("[data-reveal]");
-    if (revealEls.length) {
-      const observer = new IntersectionObserver(
-        function (entries) {
-          entries.forEach(function (entry) {
-            if (!entry.isIntersecting) return;
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          });
-        },
-        { root: null, rootMargin: "0px 0px -8% 0px", threshold: 0.08 }
-      );
-
-      revealEls.forEach(function (el) {
-        observer.observe(el);
-      });
-    }
-  } else {
-    document.querySelectorAll("[data-reveal]").forEach(function (el) {
-      el.classList.add("is-visible");
-    });
-  }
-})();
+});

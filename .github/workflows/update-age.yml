@@ -1,0 +1,42 @@
+name: Aggiorna età
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # ogni giorno alle 04:17 UTC (≈ 05:17/06:17 in Italia)
+  push:
+    branches: [main]
+  workflow_dispatch:        # avvio manuale da Actions → "Aggiorna età" → Run workflow
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-age
+  cancel-in-progress: false
+
+jobs:
+  update-age:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Calcola l'età e aggiorna l'HTML
+        env:
+          BIRTH_DATE: ${{ secrets.BIRTH_DATE }}
+        run: python3 .github/scripts/update_age.py esame/index.html
+
+      - name: Commit solo se l'età è cambiata
+        run: |
+          if git diff --quiet; then
+            echo "Età invariata: nessun commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: aggiorna età"
+          git push
+        # I push fatti con GITHUB_TOKEN non riavviano questo workflow: niente loop.

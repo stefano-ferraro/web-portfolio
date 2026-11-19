@@ -1,36 +1,54 @@
 (function () {
   "use strict";
 
-  /* ── Year ──────────────────────────────────────────────────────────────── */
-  const yearEl = document.getElementById("year");
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
-
-  /* ── Scroll reveal ─────────────────────────────────────────────────────── */
-  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  if (!prefersReducedMotion) {
-    const revealEls = document.querySelectorAll("[data-reveal]");
-    if (revealEls.length) {
-      const observer = new IntersectionObserver(
-        function (entries) {
-          entries.forEach(function (entry) {
-            if (!entry.isIntersecting) return;
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          });
-        },
-        { root: null, rootMargin: "0px 0px -8% 0px", threshold: 0.08 }
-      );
-      revealEls.forEach(function (el) { observer.observe(el); });
+  /* ── Lingua (IT/EN) ───────────────────────────────────────────────────── */
+  SFLang.init({
+    it: {
+      "meta.title": "Blender Gallery — Stefano Ferraro",
+      "meta.description": "Blender Gallery — render 3D, animazioni e sperimentazioni di Stefano Ferraro.",
+      "skip": "Vai al contenuto",
+      "nav.label": "Navigazione principale",
+      "nav.lang": "Lingua",
+      "nav.back": "Portfolio",
+      "head.eyebrow": "3D & Creatività",
+      "head.lead": "Render, animazioni e sperimentazioni realizzati in Blender nel tempo libero. Ogni lavoro fa parte di un percorso personale di esplorazione della grafica 3D — modellazione, materiali, luci e compositing.",
+      "images.title": "Render & Immagini",
+      "images.open1": "Apri render 1",
+      "images.open2": "Apri render 2",
+      "videos.title": "Animazioni & Video",
+      "videos.fallback": "Il tuo browser non supporta il tag video.",
+      "videos.caption1": "Animazione 1",
+      "lb.label": "Visualizzatore immagini",
+      "lb.close": "Chiudi",
+      "lb.prev": "Immagine precedente",
+      "lb.next": "Immagine successiva",
+      "footer.place": "Milano, Italia"
+    },
+    en: {
+      "meta.title": "Blender Gallery — Stefano Ferraro",
+      "meta.description": "Blender Gallery — 3D renders, animations and experiments by Stefano Ferraro.",
+      "skip": "Skip to content",
+      "nav.label": "Main navigation",
+      "nav.lang": "Language",
+      "nav.back": "Portfolio",
+      "head.eyebrow": "3D & Creativity",
+      "head.lead": "Renders, animations and experiments made in Blender in my free time. Each piece is part of a personal journey into 3D graphics — modelling, materials, lighting and compositing.",
+      "images.title": "Renders & Images",
+      "images.open1": "Open render 1",
+      "images.open2": "Open render 2",
+      "videos.title": "Animations & Video",
+      "videos.fallback": "Your browser does not support the video tag.",
+      "videos.caption1": "Animation 1",
+      "lb.label": "Image viewer",
+      "lb.close": "Close",
+      "lb.prev": "Previous image",
+      "lb.next": "Next image",
+      "footer.place": "Milan, Italy"
     }
-  } else {
-    document.querySelectorAll("[data-reveal]").forEach(function (el) {
-      el.classList.add("is-visible");
-    });
-  }
+  });
 
   /* ── Lightbox (images only) ────────────────────────────────────────────── */
-  const imageItems = Array.from(document.querySelectorAll(".gallery-item--image"));
+  const imageItems = Array.from(document.querySelectorAll(".gallery-item"));
   const lightbox   = document.getElementById("lightbox");
   const lbImg      = document.getElementById("lb-img");
   const lbClose    = document.getElementById("lb-close");
@@ -88,15 +106,9 @@
     showImage(currentIndex);
   }
 
-  /* Attach click / keyboard to each image item */
+  /* Ogni miniatura è un <button>: Invio/Spazio funzionano nativamente */
   imageItems.forEach(function (item, index) {
     item.addEventListener("click", function () { openLightbox(index); });
-    item.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        openLightbox(index);
-      }
-    });
   });
 
   /* Lightbox controls */
