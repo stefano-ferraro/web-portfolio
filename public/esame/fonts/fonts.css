@@ -1,0 +1,5 @@
+/* Font ospitati sul sito (prima arrivavano da Google Fonts): nessuna richiesta a terzi. */
+@font-face { font-family: "DM Sans"; font-style: normal; font-display: swap; font-weight: 100 1000; src: url(dm-sans-latin-wght-normal.woff2) format("woff2"); }
+@font-face { font-family: "Outfit"; font-style: normal; font-display: swap; font-weight: 500; src: url(outfit-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Outfit"; font-style: normal; font-display: swap; font-weight: 600; src: url(outfit-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Outfit"; font-style: normal; font-display: swap; font-weight: 700; src: url(outfit-latin-700-normal.woff2) format("woff2"); }

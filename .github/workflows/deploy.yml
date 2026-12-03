@@ -1,0 +1,60 @@
+name: Build e pubblicazione
+
+# Su ogni push compila e controlla il sito. Pubblica solo da main, e solo quando
+# Pages è impostato su "GitHub Actions" (Settings → Pages → Source).
+on:
+  push:
+    branches: [main, react]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      # versioni esatte dal lockfile, nessuno script di installazione
+      - run: npm ci --ignore-scripts
+      # se una dipendenza ha una vulnerabilità alta o critica, ci si ferma qui
+      - run: npm audit --audit-level=high
+      - run: npm run build
+      - name: Controlli sul risultato
+        run: |
+          set -e
+          # nessun dato da non pubblicare
+          ! grep -R -i -E 'paolo|sebastian|equans-' dist/workshop dist/index.html dist/en
+          # nessun indirizzo email in chiaro nelle pagine principali
+          ! grep -R -E '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}' dist/index.html dist/en/index.html dist/blender dist/en/blender
+          # ogni pagina generata ha la sua Content Security Policy
+          for f in dist/index.html dist/en/index.html dist/blender/index.html dist/en/blender/index.html; do grep -q 'Content-Security-Policy' "$f"; done
+      - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

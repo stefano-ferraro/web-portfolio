@@ -1,0 +1,11 @@
+# Aggiornamenti automatici delle dipendenze, una volta a settimana.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      tutte: { patterns: ["*"] }
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }

@@ -18,16 +18,16 @@ jobs:
   update-age:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
 
       - name: Calcola l'età e aggiorna l'HTML
         env:
           BIRTH_DATE: ${{ secrets.BIRTH_DATE }}
-        run: python3 .github/scripts/update_age.py esame/index.html
+        run: python3 .github/scripts/update_age.py public/esame/index.html
 
       - name: Commit solo se l'età è cambiata
         run: |
@@ -38,5 +38,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git commit -am "chore: aggiorna età"
+          # (con Pages su "GitHub Actions", questo push fa ripartire anche la pubblicazione)
           git push
         # I push fatti con GITHUB_TOKEN non riavviano questo workflow: niente loop.
