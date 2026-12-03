@@ -42,7 +42,7 @@ SFLang.init({
     "projects.3.desc": "Modellazione 3D e rendering: oggetti, scene e materiali.",
     "projects.4.cat": "Lavoro · presentazione 3D",
     "projects.4.title": "Workshop Hyperscale Maintenance",
-    "projects.4.desc": "La presentazione del mio gruppo al workshop Equans: 15 passi dentro un campus data center in 3D, dalla manutenzione alla gestione di una perdita nel circuito dell'acqua refrigerata.",
+    "projects.4.desc": "La presentazione del mio gruppo al workshop Equans: 16 passi dentro un campus data center in 3D, dalla manutenzione alla gestione di una perdita nel circuito dell'acqua refrigerata.",
 
     "skills.label": "Competenze",
     "skills.dev": "Sviluppo",
@@ -102,7 +102,7 @@ SFLang.init({
     "projects.3.desc": "3D modelling and rendering: objects, scenes and materials.",
     "projects.4.cat": "Work · 3D presentation",
     "projects.4.title": "Hyperscale Maintenance workshop",
-    "projects.4.desc": "My team's presentation for the Equans workshop: 15 steps through a 3D data center campus, from maintenance planning to handling a chilled-water leak.",
+    "projects.4.desc": "My team's presentation for the Equans workshop: 16 steps through a 3D data center campus, from maintenance planning to handling a chilled-water leak.",
 
     "skills.label": "Skills",
     "skills.dev": "Development",
