@@ -13,7 +13,7 @@ function canWebGL() {
   } catch { return false; }
 }
 
-export default function Hero({ t, mailHref }) {
+export default function Hero({ t }) {
   const box = useRef(null);
   const [want3D, setWant3D] = useState(false);
   const [visible, setVisible] = useState(true);
@@ -41,8 +41,8 @@ export default function Hero({ t, mailHref }) {
           </h1>
           <p className="lead reveal d2">{t.hero.lead}</p>
           <div className="hero__actions reveal d3">
-            <a className="btn btn--primary" href={mailHref || "#contatti"}>{t.hero.primary} <Arrow /></a>
-            <a className="btn" href="#lavori">{t.hero.secondary}</a>
+            <a className="btn btn--primary" href="#lavori">{t.hero.primary} <Arrow /></a>
+            <a className="btn" href="#contatti">{t.hero.secondary}</a>
           </div>
           <p className="status reveal d3"><i aria-hidden="true" /> {t.hero.status}</p>
         </div>

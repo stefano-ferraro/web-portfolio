@@ -30,14 +30,16 @@ export function renderHead(route) {
   if (route.page === "home") {
     const ld = {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      name: "Stefano Ferraro — Web & IT",
+      "@type": "Person",
+      name: "Stefano Ferraro",
       url,
       description: meta.description,
-      areaServed: { "@type": "City", name: "Milano" },
-      availableLanguage: ["it", "en"],
-      knowsAbout: ["Web design", "Sviluppo siti web", "Reti aziendali", "Wi-Fi", "Assistenza IT", "Backup"],
-      founder: { "@type": "Person", name: "Stefano Ferraro", sameAs: [t.contact.linkedinUrl, t.contact.githubUrl] },
+      jobTitle: "Data Center Trainee",
+      address: { "@type": "PostalAddress", addressLocality: "Milano", addressCountry: "IT" },
+      alumniOf: { "@type": "EducationalOrganization", name: "ITIS E. Torricelli" },
+      knowsAbout: ["Web development", "React", "Shopify", "Networking", "Cisco", "Linux", "Blender", "Three.js"],
+      knowsLanguage: ["it", "en"],
+      sameAs: [t.contact.linkedinUrl, t.contact.githubUrl],
     };
     tags.push(`<script type="application/ld+json">${safeJson(ld)}</script>`);
   }

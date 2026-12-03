@@ -18,9 +18,9 @@ export default function About({ t }) {
             {t.about.text.map((p, i) => <p key={i} className={`reveal d${i + 1}`}>{p}</p>)}
           </div>
           <ul className="rack reveal d2">
-            <li className="rack__head" aria-hidden="true"><span>RACK-01</span><span>4U · online</span></li>
-            {t.about.creds.map((c) => (
-              <li key={c.v} className="unit">
+            <li className="rack__head" aria-hidden="true"><span>RACK-01</span><span>{t.about.rack}</span></li>
+            {t.about.units.map((c) => (
+              <li key={c.v} className={"unit" + (c.k === t.about.units[0].k ? " unit--work" : "")}>
                 <span className="unit__k">{c.k}</span>
                 <span className="unit__v"><b>{c.v}</b><small>{c.m}</small></span>
                 <span className="leds" aria-hidden="true"><i /><i /><i /></span>

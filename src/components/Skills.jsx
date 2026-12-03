@@ -26,7 +26,21 @@ function NetIcon() {
   );
 }
 
-function Card({ s, i }) {
+function CubeIcon() {
+  return (
+    <svg className="svc__icon" viewBox="0 0 92 92" aria-hidden="true" focusable="false">
+      <path className="ic-stroke ic-dim" d="M46 14 74 30v32L46 78 18 62V30z" />
+      <path className="ic-stroke ic-draw" d="M18 30l28 16 28-16" />
+      <path className="ic-stroke ic-draw d2" d="M46 46v32" />
+      <circle className="ic-dot" cx="46" cy="46" r="3" />
+    </svg>
+  );
+}
+
+const ICONS = { web: WebIcon, net: NetIcon, "3d": CubeIcon };
+
+function Card({ s, i, proof }) {
+  const Icon = ICONS[s.id];
   const ref = useRef(null);
   // il bagliore segue il puntatore (variabili CSS impostate via JS, compatibili con la CSP)
   const onMove = (e) => {
@@ -38,26 +52,26 @@ function Card({ s, i }) {
     <article ref={ref} className={`svc reveal d${i + 1}`} onPointerMove={onMove}>
       <div className="svc__top">
         <span className="svc__tag">{s.tag}</span>
-        {s.id === "web" ? <WebIcon /> : <NetIcon />}
+        <Icon />
       </div>
       <h3>{s.title}</h3>
       <p>{s.lead}</p>
       <ul>{s.points.map((p) => <li key={p}>{p}</li>)}</ul>
-      <p className="svc__for">{s.for}</p>
+      <p className="svc__for"><span>{proof}:</span> {s.proof}</p>
     </article>
   );
 }
 
-export default function Services({ t }) {
+export default function Skills({ t }) {
   return (
-    <section className="section" id="servizi" aria-labelledby="servizi-t">
+    <section className="section" id="competenze" aria-labelledby="competenze-t">
       <div className="wrap">
         <div className="section__head">
-          <span className="label reveal">{t.services.label}</span>
-          <h2 id="servizi-t" className="h2 reveal d1">{t.services.title}</h2>
+          <span className="label reveal">{t.skills.label}</span>
+          <h2 id="competenze-t" className="h2 reveal d1">{t.skills.title}</h2>
         </div>
         <div className="services">
-          {t.services.items.map((s, i) => <Card key={s.id} s={s} i={i} />)}
+          {t.skills.items.map((s, i) => <Card key={s.id} s={s} i={i} proof={t.skills.proof} />)}
         </div>
       </div>
     </section>

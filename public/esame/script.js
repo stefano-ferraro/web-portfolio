@@ -25,7 +25,7 @@ SFLang.init({
     "about.alt": "Ritratto di Stefano Ferraro",
     "about.p1a": "Sono Stefano Ferraro, ho",
     "about.p1b":
-      "anni. Mi sono diplomato come perito informatico all'ITIS E. Torricelli di Milano e oggi lavoro come Data Center Trainee in Equans.",
+      "anni. Mi sono diplomato come perito informatico all'ITIS E. Torricelli di Milano e oggi lavoro come Data Center Trainee a Milano.",
     "about.p2":
       "Mi piace capire come funzionano le cose dietro le quinte: infrastruttura, reti e sviluppo software sono i campi che mi interessano di più.",
     "about.p3":
@@ -57,7 +57,7 @@ SFLang.init({
     "exp.title": "Esperienza lavorativa",
     "exp.1.when": "Ott 2026 – in corso",
     "exp.1.role": "Data Center Trainee (apprendistato)",
-    "exp.1.org": "Equans · Area Milano",
+    "exp.1.org": "Data center · Area Milano",
     "exp.1.desc": "Gestione e monitoraggio dell'infrastruttura di un data center.",
     "exp.2.when": "Feb 2025 – set 2026",
     "exp.2.role": "Cameriere / Chef de rang",
@@ -112,7 +112,7 @@ SFLang.init({
     "about.alt": "Portrait of Stefano Ferraro",
     "about.p1a": "I'm Stefano Ferraro, I'm",
     "about.p1b":
-      "years old. I graduated as an IT technician from ITIS E. Torricelli in Milan, and I now work as a Data Center Trainee at Equans.",
+      "years old. I graduated as an IT technician from ITIS E. Torricelli in Milan, and I now work as a Data Center Trainee in Milan.",
     "about.p2":
       "I like understanding how things work behind the scenes: infrastructure, networking and software development are the areas I care about most.",
     "about.p3":
@@ -144,7 +144,7 @@ SFLang.init({
     "exp.title": "Work experience",
     "exp.1.when": "Oct 2026 – present",
     "exp.1.role": "Data Center Trainee (apprenticeship)",
-    "exp.1.org": "Equans · Milan area",
+    "exp.1.org": "Data center · Milan area",
     "exp.1.desc": "Managing and monitoring data center infrastructure.",
     "exp.2.when": "Feb 2025 – Sep 2026",
     "exp.2.role": "Waiter / Chef de rang",

@@ -16,9 +16,9 @@ export default function Nav({ t, lang, page }) {
         </a>
         <nav aria-label={t.a11y.nav}>
           <ul className="nav__links">
-            <li><a href={anchor("servizi")}>{t.nav.services}</a></li>
-            <li><a href={anchor("metodo")}>{t.nav.method}</a></li>
             <li><a href={anchor("lavori")}>{t.nav.work}</a></li>
+            <li><a href={anchor("competenze")}>{t.nav.skills}</a></li>
+            <li><a href={anchor("metodo")}>{t.nav.method}</a></li>
             <li><a href={anchor("chi-sono")}>{t.nav.about}</a></li>
           </ul>
         </nav>

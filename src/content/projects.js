@@ -2,6 +2,23 @@
 // "image" è l'anteprima in /public/assets/work/; senza immagine si può usare "visual" (disegno SVG).
 export const projects = [
   {
+    id: "concrete",
+    href: "https://concretedreams.it/",
+    external: true,
+    image: "/assets/work/concretedreams.jpg",
+    stack: ["Shopify", "E-commerce", "Blender"],
+    it: {
+      label: "Progetto reale · online",
+      title: "Concrete Dreams",
+      text: "Il negozio online di un brand streetwear, realizzato su Shopify. Il logo animato in homepage l'ho modellato e animato in Blender.",
+    },
+    en: {
+      label: "Real project · live",
+      title: "Concrete Dreams",
+      text: "The online store of a streetwear brand, built on Shopify. I modelled and animated the logo on the homepage in Blender.",
+    },
+  },
+  {
     id: "workshop",
     href: "/workshop/",
     external: false,
@@ -16,23 +33,6 @@ export const projects = [
       label: "Team project",
       title: "Interactive 3D presentation",
       text: "For a data center maintenance workshop: 16 steps through a 3D campus, covering redundancy, shifts, KPIs and a simulated crisis.",
-    },
-  },
-  {
-    id: "concrete",
-    href: "https://stefano-ferraro.github.io/ConcreteDreams/",
-    external: true,
-    image: "/assets/work/concrete.jpg",
-    stack: ["UI", "HTML/CSS", "JavaScript"],
-    it: {
-      label: "Esercizio di redesign",
-      title: "Concrete Dreams",
-      text: "Concept e redesign di un brand streetwear: identità visiva, interfaccia e frontend.",
-    },
-    en: {
-      label: "Redesign exercise",
-      title: "Concrete Dreams",
-      text: "Concept and redesign of a streetwear brand: visual identity, interface and frontend.",
     },
   },
   {
