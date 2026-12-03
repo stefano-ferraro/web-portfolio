@@ -1,0 +1,5 @@
+# Hai trovato un problema di sicurezza su questo sito? Scrivimi qui, grazie.
+Contact: https://www.linkedin.com/in/stefano-angelo-ferraro
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: it, en
+Canonical: https://stefanoferraro.dev/.well-known/security.txt
