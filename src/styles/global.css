@@ -341,7 +341,16 @@ button { font: inherit; color: inherit; }
 }
 
 /* ─── Chi sono: rack ──────────────────────────────────────────────────── */
-.about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.about { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+.about__main { display: grid; gap: 0.2rem; }
+.about__main .rack { margin-top: 1.2rem; }
+.cam { position: sticky; top: 96px; margin: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line-strong); background: #070b18; box-shadow: 0 40px 100px -40px rgba(56, 214, 255, 0.35); }
+.cam img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; filter: saturate(0.9) contrast(1.05); }
+.cam::before, .cam::after { content: ""; position: absolute; width: 34px; height: 34px; border: 2px solid var(--cyan); z-index: 1; opacity: 0.85; }
+.cam::before { top: 14px; left: 14px; border-right: 0; border-bottom: 0; border-top-left-radius: 6px; }
+.cam::after { bottom: 52px; right: 14px; border-left: 0; border-top: 0; border-bottom-right-radius: 6px; }
+.cam figcaption { display: flex; justify-content: space-between; padding: 0.75rem 1rem; font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); border-top: 1px solid var(--line); }
+.cam figcaption i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #ff5f57; margin-right: 0.35rem; animation: blink 1.6s steps(1) infinite; }
 .about__text p { color: var(--muted); margin: 0 0 1.1rem; font-size: 1.08rem; }
 .about__text p:first-of-type { color: var(--ink); }
 .rack {
@@ -368,11 +377,11 @@ button { font: inherit; color: inherit; }
 .leds i:nth-child(2) { background: var(--cyan); box-shadow: 0 0 8px var(--cyan); animation-duration: 1.7s; }
 .leds i:nth-child(3) { background: var(--amber); box-shadow: 0 0 8px var(--amber); animation-duration: 2.3s; animation-delay: 0.4s; }
 @keyframes led { 0%, 100% { opacity: 1; } 47% { opacity: 1; } 50% { opacity: 0.25; } 53% { opacity: 1; } }
-@media (max-width: 900px) { .about { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .about { grid-template-columns: 1fr; } .cam { position: relative; top: 0; max-width: 420px; } }
 @media (max-width: 460px) { .unit__k { display: none; } }
 
 /* ─── Contatti: console ───────────────────────────────────────────────── */
-.contact { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.contact { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; }
 .console {
   border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line-strong);
   background: rgba(7, 11, 24, 0.92); box-shadow: 0 40px 100px -40px rgba(56, 214, 255, 0.35);
@@ -385,7 +394,7 @@ button { font: inherit; color: inherit; }
 .console__body { padding: 1.3rem 1.3rem 1.5rem; display: grid; gap: 0.9rem; }
 .console__cmd { color: var(--muted); }
 .console__cmd b { color: var(--green); font-weight: 500; }
-.row { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr) auto; gap: 0.8rem; align-items: center; padding: 0.7rem 0.8rem; border-radius: 8px; border: 1px solid transparent; transition: border-color 0.2s, background 0.2s; }
+.row { display: grid; grid-template-columns: 6rem minmax(0, 1fr) auto; gap: 0.8rem; align-items: center; padding: 0.7rem 0.8rem; border-radius: 8px; border: 1px solid transparent; transition: border-color 0.2s, background 0.2s; }
 .row:hover { border-color: var(--line); background: rgba(56, 214, 255, 0.04); }
 .row__k { color: var(--cyan); }
 .row__k::before { content: "> "; color: var(--dim); }
@@ -400,7 +409,8 @@ button { font: inherit; color: inherit; }
 .row__a a:hover, .row__a button:hover { color: var(--bg); background: var(--cyan); border-color: var(--cyan); }
 .row__a .is-done { color: var(--bg); background: var(--green); border-color: var(--green); }
 .console__foot { color: var(--dim); font-size: 0.8rem; padding-top: 0.3rem; }
-@media (max-width: 900px) { .contact { grid-template-columns: 1fr; } }
+@media (min-width: 1061px) { .row__v { white-space: nowrap; } }
+@media (max-width: 1060px) { .contact { grid-template-columns: 1fr; } .console { max-width: 760px; } }
 @media (max-width: 520px) {
   .row { grid-template-columns: 1fr; gap: 0.35rem; }
 }

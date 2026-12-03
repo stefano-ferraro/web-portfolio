@@ -87,6 +87,8 @@ export default {
   },
 
   about: {
+    photoAlt: "Stefano Ferraro, di notte davanti all'Arco di Trionfo a Parigi",
+    photoPlace: "Parigi",
     label: "Chi sono",
     title: "Un metodo da infrastruttura critica, per progetti su misura.",
     text: [

@@ -1,5 +1,5 @@
 // Un oggetto = una card nella sezione Lavori. Aggiungere un progetto = aggiungere una voce.
-// "visual" sceglie l'anteprima: un'immagine in /public/assets/work/ oppure un disegno SVG.
+// "image" è l'anteprima in /public/assets/work/; senza immagine si può usare "visual" (disegno SVG).
 export const projects = [
   {
     id: "workshop",
@@ -22,7 +22,7 @@ export const projects = [
     id: "concrete",
     href: "https://stefano-ferraro.github.io/ConcreteDreams/",
     external: true,
-    visual: "shop",
+    image: "/assets/work/concrete.jpg",
     stack: ["UI", "HTML/CSS", "JavaScript"],
     it: {
       label: "Esercizio di redesign",
@@ -39,7 +39,7 @@ export const projects = [
     id: "alacer",
     href: "https://stefano-ferraro.github.io/Alacer/",
     external: true,
-    visual: "landing",
+    image: "/assets/work/alacer.jpg",
     stack: ["Landing page", "HTML/CSS"],
     it: {
       label: "Progetto scolastico",
@@ -56,7 +56,7 @@ export const projects = [
     id: "esame",
     href: "/esame/",
     external: false,
-    visual: "doc",
+    image: "/assets/work/esame.jpg",
     stack: ["Web design", "IT/EN"],
     it: {
       label: "Esame di maturità 2026",

@@ -87,6 +87,8 @@ export default {
   },
 
   about: {
+    photoAlt: "Stefano Ferraro at night in front of the Arc de Triomphe in Paris",
+    photoPlace: "Paris",
     label: "About",
     title: "A critical-infrastructure mindset, for projects made to measure.",
     text: [
