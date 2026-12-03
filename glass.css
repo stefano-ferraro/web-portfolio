@@ -469,6 +469,7 @@ a.tile:hover { border-color: rgba(255, 255, 255, 0.32); background: rgba(255, 25
   .about__photo { aspect-ratio: 4 / 5; height: 100%; }
   .bento .card--exp .timeline { grid-template-columns: 1fr 1fr; }
   .projects { grid-template-columns: repeat(2, 1fr); }
+  .project--featured { grid-column: 1 / -1; }
 }
 
 /* ─── Desktop: bento a 6 colonne, nessun buco ──────────────────────── */
