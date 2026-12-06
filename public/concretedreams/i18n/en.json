@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "title": "Concrete Dreams — No one can stop the hunger",
+    "description": "Concrete Dreams: streetwear from the streets, to the streets. Bombers, tees and Dreamer hats.",
+    "locale": "en"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "shop": "Shop",
+    "about": "Who we are",
+    "language": "Language",
+    "cart": "Cart"
+  },
+  "hero": {
+    "line1": "No one",
+    "line2": "can stop",
+    "line3": "the hunger.",
+    "cta": "See the pieces",
+    "slogan": "No one can stop the hunger",
+    "videoLabel": "The Concrete Dreams logo in chrome"
+  },
+  "shop": {
+    "title": "Our drops",
+    "intro": "Every piece carries three things: hunger, sacrifice, risk. Everything else is noise.",
+    "loadError": "The products didn't load. Reload the page."
+  },
+  "product": {
+    "size": "Size",
+    "oneSize": "One size",
+    "soldOut": "Sold out",
+    "add": "Add to cart",
+    "added": "Added.",
+    "pickSize": "Pick a size.",
+    "was": "Was",
+    "now": "Now",
+    "photoSoon": "Photo coming",
+    "close": "Close"
+  },
+  "street": {
+    "title": "On the street"
+  },
+  "about": {
+    "title": "Who we are",
+    "body1": "We started on the pavement, sure that a piece of clothing can tell a story better than a caption. Every piece has to say something, to whoever wears it and whoever watches it go by.",
+    "body2": "No shortcuts. Just hunger."
+  },
+  "footer": {
+    "label": "Useful links",
+    "contact": "Contact us",
+    "shipping": "Shipping",
+    "returns": "Returns & refunds",
+    "privacy": "Privacy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved."
+  },
+  "cart": {
+    "title": "Cart",
+    "close": "Close cart",
+    "empty": "Your cart is empty.",
+    "size": "Size",
+    "decrease": "One less",
+    "increase": "One more",
+    "remove": "Remove",
+    "total": "Total",
+    "checkout": "Go to checkout",
+    "checkoutPending": "Checkout on this site is coming soon. To order right now, use the shop:",
+    "shopLink": "concretedreams.it"
+  },
+  "strip": {
+    "drop": "Latest drop is live",
+    "discount": "15% off when you sign up"
+  },
+  "newsletter": {
+    "title": "Before everyone else.",
+    "text": "Drops, restocks and things that never make it to social. Sign up and take 15% off.",
+    "label": "Your email",
+    "submit": "Subscribe"
+  }
+}

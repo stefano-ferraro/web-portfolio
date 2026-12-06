@@ -19,6 +19,23 @@ export const projects = [
     },
   },
   {
+    id: "concrete-site",
+    href: "/concretedreams/",
+    external: false,
+    image: "/assets/work/concretedreams-site.jpg",
+    stack: ["HTML/CSS", "JavaScript", "IT/EN"],
+    it: {
+      label: "Progetto reale · nuovo sito",
+      title: "Concrete Dreams, su misura",
+      text: "Il nuovo sito del brand, scritto a mano senza framework: catalogo, carrello e due lingue, con il pagamento che passa al checkout di Shopify.",
+    },
+    en: {
+      label: "Real project · new site",
+      title: "Concrete Dreams, custom build",
+      text: "The brand's new site, hand-written with no framework: catalogue, bag and two languages, with payment handed off to Shopify checkout.",
+    },
+  },
+  {
     id: "workshop",
     href: "/workshop/",
     external: false,

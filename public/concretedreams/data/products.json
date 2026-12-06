@@ -1,0 +1,212 @@
+{
+  "currency": "EUR",
+  "shopUrl": "https://concretedreams.it",
+  "products": [
+    {
+      "slug": "paisley-rebellion-bomber",
+      "shopify": {
+        "productId": 10197173797200,
+        "handle": "senza-titolo-12ago_18-40"
+      },
+      "name": {
+        "it": "Bomber “Paisley Rebellion”",
+        "en": "“Paisley Rebellion” Bomber Jacket"
+      },
+      "category": {
+        "it": "Giacca",
+        "en": "Outerwear"
+      },
+      "description": {
+        "it": "Bomber imbottito e trapuntato in cotone pesante da 500 GSM, da portare in ogni stagione. Paisley sopra, nero pieno sotto, zip robusta, due tasche con bottone in metallo e logo in metallo sul petto.",
+        "en": "Quilted, padded bomber in heavy 500 GSM cotton, made for every season. Paisley up top, solid black below, a sturdy zip, two pockets with metal buttons and a metal logo on the chest."
+      },
+      "price": 79.96,
+      "compareAtPrice": 119.96,
+      "variants": [
+        {
+          "size": "S",
+          "shopifyVariantId": 51882235035984,
+          "available": true
+        },
+        {
+          "size": "M",
+          "shopifyVariantId": 51882235068752,
+          "available": true
+        },
+        {
+          "size": "L",
+          "shopifyVariantId": 51882235101520,
+          "available": true
+        }
+      ],
+      "images": [
+        "images/products/paisley-rebellion-bomber-1.webp"
+      ]
+    },
+    {
+      "slug": "grordt-tee",
+      "shopify": {
+        "productId": 10200287150416,
+        "handle": "grordt-t-shirt"
+      },
+      "name": {
+        "it": "T-shirt “GRorDT”",
+        "en": "“GRorDT” T-shirt"
+      },
+      "category": {
+        "it": "T-shirt",
+        "en": "Tee"
+      },
+      "description": {
+        "it": "Per chi è cresciuto in strada e vuole prendersi tutto, senza fare sconti a nessuno. Cotone da 260 GSM, stampa su maniche, fronte e retro.",
+        "en": "For anyone raised on the street who wants it all, no concessions. 260 GSM cotton, print across the sleeves, front and back."
+      },
+      "price": 25.96,
+      "compareAtPrice": 34.96,
+      "variants": [
+        {
+          "size": "S",
+          "shopifyVariantId": 51888063709520,
+          "available": false
+        },
+        {
+          "size": "M",
+          "shopifyVariantId": 51888063742288,
+          "available": true
+        },
+        {
+          "size": "L",
+          "shopifyVariantId": 51888063775056,
+          "available": true
+        }
+      ],
+      "images": [
+        "images/products/grordt-tee-1.webp"
+      ]
+    },
+    {
+      "slug": "camo-dreamer-hat",
+      "shopify": {
+        "productId": 10522752123216,
+        "handle": "senza-titolo-8giu_06-09-17"
+      },
+      "name": {
+        "it": "Cappello “Camo Dreamer”",
+        "en": "“Camo Dreamer” hat"
+      },
+      "category": {
+        "it": "Cappello",
+        "en": "Hat"
+      },
+      "description": {
+        "it": "Camo su tutto il cappello, logo Concrete Dreams ricamato in 3D bianco che gira dal lato destro al davanti, sottovisiera bianca. Snapback bianco, taglia unica.",
+        "en": "Camo all over, white 3D Concrete Dreams embroidery wrapping from the right side to the front, white underbrim. White snapback, one size."
+      },
+      "price": 29.96,
+      "compareAtPrice": 39.96,
+      "variants": [
+        {
+          "size": null,
+          "shopifyVariantId": 53120640418128,
+          "available": true
+        }
+      ],
+      "images": [
+        "images/products/camo-dreamer-hat-1.webp"
+      ]
+    },
+    {
+      "slug": "dreamer-hat-money-on-my-mind",
+      "shopify": {
+        "productId": 10670553792848,
+        "handle": "dreamer-hat-money-slave"
+      },
+      "name": {
+        "it": "“Dreamer Hat” Money On My Mind",
+        "en": "“Dreamer Hat” money on my mind"
+      },
+      "category": {
+        "it": "Cappello",
+        "en": "Hat"
+      },
+      "description": {
+        "it": "Nero, logo Concrete Dreams ricamato in 3D bianco dal lato destro al davanti, e sotto la visiera una stampa di banconote. Snapback bianco, taglia unica.",
+        "en": "Black, white 3D Concrete Dreams embroidery from the right side to the front, and a money print under the brim. White snapback, one size."
+      },
+      "price": 34.96,
+      "compareAtPrice": 44.96,
+      "variants": [
+        {
+          "size": null,
+          "shopifyVariantId": 53829659328848,
+          "available": true
+        }
+      ],
+      "images": [
+        "images/products/dreamer-hat-money-on-my-mind-1.webp"
+      ]
+    },
+    {
+      "slug": "dreamer-hat-camo-pink",
+      "shopify": {
+        "productId": 10670552875344,
+        "handle": "camo-pink-dreamer-hat"
+      },
+      "name": {
+        "it": "Camo Pink “Dreamer Hat”",
+        "en": "Camo Pink “Dreamer Hat”"
+      },
+      "category": {
+        "it": "Cappello",
+        "en": "Hat"
+      },
+      "description": {
+        "it": "Camo rosa su tutto il cappello, logo 3D bianco dal lato destro al davanti, sottovisiera bianca. Snapback bianco, taglia unica.",
+        "en": "Pink camo all over, white 3D logo from the right side to the front, white underbrim. White snapback, one size."
+      },
+      "price": 34.96,
+      "compareAtPrice": 44.96,
+      "variants": [
+        {
+          "size": null,
+          "shopifyVariantId": 53829655986512,
+          "available": true
+        }
+      ],
+      "images": [
+        "images/products/dreamer-hat-camo-pink-1.webp"
+      ]
+    },
+    {
+      "slug": "dreamer-hats-bundle",
+      "shopify": {
+        "productId": 10670554186064,
+        "handle": "bundle-dreamer-hats"
+      },
+      "name": {
+        "it": "Bundle “Dreamer Hats”",
+        "en": "Bundle “Dreamer Hats”"
+      },
+      "category": {
+        "it": "Bundle",
+        "en": "Bundle"
+      },
+      "description": {
+        "it": "Tutti e tre: camo, nero e camo rosa.",
+        "en": "All three: camo, black and pink camo."
+      },
+      "price": 99.88,
+      "compareAtPrice": null,
+      "variants": [
+        {
+          "size": null,
+          "shopifyVariantId": 53829661196624,
+          "available": true
+        }
+      ],
+      "images": [
+        "images/products/dreamer-hats-bundle-1.webp"
+      ]
+    }
+  ]
+}

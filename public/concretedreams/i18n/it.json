@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "title": "Concrete Dreams — No one can stop the hunger",
+    "description": "Concrete Dreams: streetwear dalla strada, per la strada. Bomber, t-shirt e cappelli Dreamer.",
+    "locale": "it-IT"
+  },
+  "nav": {
+    "label": "Navigazione principale",
+    "shop": "Shop",
+    "about": "Chi siamo",
+    "language": "Lingua",
+    "cart": "Carrello"
+  },
+  "hero": {
+    "line1": "No one",
+    "line2": "can stop",
+    "line3": "the hunger.",
+    "cta": "Vedi i pezzi",
+    "slogan": "No one can stop the hunger",
+    "videoLabel": "Il logo Concrete Dreams in cromo"
+  },
+  "shop": {
+    "title": "I nostri drop",
+    "intro": "Ogni pezzo si porta dietro tre cose: fame, sacrificio, rischio. Il resto è rumore.",
+    "loadError": "I prodotti non si sono caricati. Ricarica la pagina."
+  },
+  "product": {
+    "size": "Taglia",
+    "oneSize": "Taglia unica",
+    "soldOut": "Esaurito",
+    "add": "Aggiungi al carrello",
+    "added": "Aggiunto.",
+    "pickSize": "Scegli una taglia.",
+    "was": "Prima",
+    "now": "Ora",
+    "photoSoon": "Foto in arrivo",
+    "close": "Chiudi"
+  },
+  "street": {
+    "title": "Per strada"
+  },
+  "about": {
+    "title": "Chi siamo",
+    "body1": "Siamo partiti dal marciapiede, convinti che un capo possa raccontare una storia meglio di un post. Ogni pezzo deve dire qualcosa, a chi lo porta e a chi lo vede passare.",
+    "body2": "Niente scorciatoie. Solo fame."
+  },
+  "footer": {
+    "label": "Link utili",
+    "contact": "Scrivici",
+    "shipping": "Spedizioni",
+    "returns": "Resi e rimborsi",
+    "privacy": "Privacy",
+    "terms": "Termini di servizio",
+    "rights": "Tutti i diritti riservati."
+  },
+  "cart": {
+    "title": "Carrello",
+    "close": "Chiudi il carrello",
+    "empty": "Il carrello è vuoto.",
+    "size": "Taglia",
+    "decrease": "Uno in meno",
+    "increase": "Uno in più",
+    "remove": "Rimuovi",
+    "total": "Totale",
+    "checkout": "Vai al pagamento",
+    "checkoutPending": "Il pagamento su questo sito arriva a breve. Per ordinare adesso, passa dallo shop:",
+    "shopLink": "concretedreams.it"
+  },
+  "strip": {
+    "drop": "Ultimo drop online",
+    "discount": "15% di sconto se ti iscrivi"
+  },
+  "newsletter": {
+    "title": "Prima degli altri.",
+    "text": "Drop, restock e cose che sui social non arrivano. Iscriviti e hai il 15% di sconto.",
+    "label": "La tua email",
+    "submit": "Iscriviti"
+  }
+}

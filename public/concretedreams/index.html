@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="it" class="is-loading">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Italian defaults for crawlers without JS; js/i18n.js rewrites these per language -->
+  <title>Concrete Dreams — No one can stop the hunger</title>
+  <meta name="description" content="Concrete Dreams: streetwear dalla strada, per la strada. Bomber, t-shirt e cappelli Dreamer.">
+  <link rel="canonical" href="https://concretedreams.it/">
+  <link rel="alternate" hreflang="it" href="https://concretedreams.it/">
+  <link rel="alternate" hreflang="en" href="https://concretedreams.it/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://concretedreams.it/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Concrete Dreams">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:image" content="https://concretedreams.it/images/products/paisley-rebellion-bomber-1.webp">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Big+Shoulders:wght@800;900&family=Big+Shoulders+Stencil:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <noscript><style>.is-loading .site { opacity: 1; }</style></noscript>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+  <div class="site">
+    <header class="masthead">
+      <nav class="masthead__nav" data-i18n-attr="aria-label:nav.label">
+        <a href="#shop" data-i18n="nav.shop"></a>
+        <a href="#about" data-i18n="nav.about"></a>
+      </nav>
+
+      <!-- Logo: assets/logo-script.png (the script cropped from assets/logo.png); the plain wordmark shows if it's missing -->
+      <a href="#top" class="masthead__logo logo" aria-label="Concrete Dreams">
+        <img class="logo__image" data-src="assets/logo-script.png" alt="">
+        <span class="logo__fallback" aria-hidden="true">Concrete Dreams</span>
+      </a>
+
+      <div class="masthead__tools">
+        <div class="lang-switch" role="group" data-i18n-attr="aria-label:nav.language">
+          <button type="button" class="lang-switch__option" data-lang="it" lang="it">IT</button>
+          <button type="button" class="lang-switch__option" data-lang="en" lang="en">EN</button>
+        </div>
+        <button type="button" class="cart-button" id="cartButton" aria-controls="cart" aria-expanded="false">
+          <span data-i18n="nav.cart"></span>
+          <span class="cart-button__count" id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero: the chrome logo video (assets/hero.mp4). Until it exists, the logo lockup fills the space. -->
+      <section class="hero" aria-labelledby="heroTitle">
+        <h1 class="hero__title" id="heroTitle">
+          <span data-i18n="hero.line1"></span>
+          <span data-i18n="hero.line2"></span>
+          <span data-i18n="hero.line3"></span>
+        </h1>
+        <a href="#shop" class="hero__cta" data-i18n="hero.cta"></a>
+      </section>
+
+      <!-- The slogan strip: the page's one moving element (stops with reduced motion) -->
+      <div class="slogan-strip" aria-hidden="true">
+        <div class="slogan-strip__track">
+          <span data-i18n="strip.drop"></span><span data-i18n="strip.discount"></span><span data-i18n="hero.slogan"></span>
+          <span data-i18n="strip.drop"></span><span data-i18n="strip.discount"></span><span data-i18n="hero.slogan"></span>
+        </div>
+      </div>
+
+      <section class="hero-video" hidden>
+        <video class="hero__video" muted loop playsinline preload="metadata" data-i18n-attr="aria-label:hero.videoLabel">
+          <source data-src="assets/hero.mp4" type="video/mp4">
+        </video>
+      </section>
+
+      <section class="shop" id="shop" aria-labelledby="shopTitle">
+        <header class="shop__head">
+          <h2 class="section-title" id="shopTitle" data-i18n="shop.title"></h2>
+          <p class="shop__intro" data-i18n="shop.intro"></p>
+        </header>
+        <ul class="shop__grid" id="shopGrid"></ul>
+        <p class="shop__error" id="shopError" data-i18n="shop.loadError" hidden></p>
+      </section>
+
+      <!-- Shown only once at least one photo exists in images/lookbook/ -->
+      <section class="street" id="street" aria-labelledby="streetTitle" hidden>
+        <h2 class="section-title" id="streetTitle" data-i18n="street.title"></h2>
+        <div class="street__strip">
+          <img class="street__photo" data-src="images/lookbook/look-1.jpg" alt="">
+          <img class="street__photo" data-src="images/lookbook/look-2.jpg" alt="">
+          <img class="street__photo" data-src="images/lookbook/look-3.jpg" alt="">
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="aboutTitle">
+        <h2 class="about__title" id="aboutTitle" data-i18n="about.title"></h2>
+        <div class="about__text">
+          <p data-i18n="about.body1"></p>
+          <p data-i18n="about.body2"></p>
+        </div>
+        <p class="about__slogan" data-i18n="hero.slogan"></p>
+      </section>
+    </main>
+
+    <!-- Posts to Shopify's own newsletter form (customer + "newsletter" tag), the same one the store uses -->
+    <section class="newsletter" aria-labelledby="newsletterTitle">
+      <h2 class="newsletter__title" id="newsletterTitle" data-i18n="newsletter.title"></h2>
+      <p class="newsletter__text" data-i18n="newsletter.text"></p>
+      <form class="newsletter__form" method="post" action="https://concretedreams.it/contact#contact_form">
+        <input type="hidden" name="form_type" value="customer">
+        <input type="hidden" name="utf8" value="✓">
+        <input type="hidden" name="contact[tags]" value="newsletter">
+        <label class="visually-hidden" for="newsletterEmail" data-i18n="newsletter.label"></label>
+        <input class="newsletter__input" id="newsletterEmail" type="email" name="contact[email]" autocomplete="email" required data-i18n-attr="placeholder:newsletter.label">
+        <button type="submit" class="newsletter__button" data-i18n="newsletter.submit"></button>
+      </form>
+    </section>
+
+    <footer class="footer" id="contact">
+      <nav class="footer__links" data-i18n-attr="aria-label:footer.label">
+        <a href="https://concretedreams.it/pages/contact" data-i18n="footer.contact"></a>
+        <a href="https://concretedreams.it/policies/shipping-policy" data-i18n="footer.shipping"></a>
+        <a href="https://concretedreams.it/policies/refund-policy" data-i18n="footer.returns"></a>
+        <a href="https://concretedreams.it/policies/privacy-policy" data-i18n="footer.privacy"></a>
+        <a href="https://concretedreams.it/policies/terms-of-service" data-i18n="footer.terms"></a>
+      </nav>
+      <div class="footer__logo logo" role="img" aria-label="Concrete Dreams">
+        <img class="logo__image" data-src="assets/logo-script.png" alt="">
+        <span class="logo__fallback" aria-hidden="true">Concrete<br>Dreams</span>
+      </div>
+      <p class="footer__legal">© <span id="year"></span> Concrete Dreams. <span data-i18n="footer.rights"></span></p>
+    </footer>
+  </div>
+
+  <!-- Product view: opened from the grid, or straight from a link like /#grordt-tee -->
+  <dialog class="product-view" id="productView" aria-labelledby="productViewName">
+    <button type="button" class="product-view__close" data-product-close data-i18n-attr="aria-label:product.close">✕</button>
+    <div class="product-view__media">
+      <img class="product-view__photo" alt="" width="1200" height="1600">
+      <p class="product-view__placeholder" data-i18n="product.photoSoon"></p>
+    </div>
+    <div class="product-view__body">
+      <h2 class="product-view__name" id="productViewName"></h2>
+      <p class="product-view__price price"></p>
+      <p class="product-view__description"></p>
+      <form class="product-view__form" novalidate>
+        <fieldset class="sizes">
+          <legend class="sizes__legend"></legend>
+          <div class="sizes__options"></div>
+        </fieldset>
+        <p class="product-view__error" role="alert"></p>
+        <button type="submit" class="button product-view__add"></button>
+      </form>
+    </div>
+  </dialog>
+
+  <aside class="cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+    <div class="cart__backdrop" data-cart-close></div>
+    <div class="cart__panel">
+      <header class="cart__head">
+        <h2 class="cart__title" id="cartTitle" data-i18n="cart.title"></h2>
+        <button type="button" class="cart__close" data-cart-close data-i18n-attr="aria-label:cart.close">✕</button>
+      </header>
+      <p class="cart__empty" id="cartEmpty" data-i18n="cart.empty"></p>
+      <ul class="cart__lines" id="cartLines"></ul>
+      <footer class="cart__foot" id="cartFoot" hidden>
+        <p class="cart__total"><span data-i18n="cart.total"></span> <strong id="cartTotal"></strong></p>
+        <a class="button cart__checkout" id="cartCheckout" data-i18n="cart.checkout"></a>
+        <p class="cart__pending" id="cartPending" hidden>
+          <span data-i18n="cart.checkoutPending"></span>
+          <a href="https://concretedreams.it" data-i18n="cart.shopLink"></a>
+        </p>
+      </footer>
+    </div>
+  </aside>
+
+  <template id="tileTemplate">
+    <li class="tile">
+      <a class="tile__link">
+        <span class="tile__media">
+          <img class="tile__photo" alt="" width="1200" height="1600" loading="lazy">
+          <span class="tile__placeholder"></span>
+        </span>
+        <span class="tile__info">
+          <span class="tile__name"></span>
+          <span class="tile__price price"></span>
+        </span>
+      </a>
+    </li>
+  </template>
+
+</body>
+</html>
